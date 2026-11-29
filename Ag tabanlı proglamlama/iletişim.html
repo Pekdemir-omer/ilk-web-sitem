@@ -1,80 +1,64 @@
 <!DOCTYPE html>
-<html lang="tr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>İletişim - TEKNOFEST Çip Tasarım Takımı</title>
-    <link rel="stylesheet" href="stil.css">
-</head>
-<body>
+<html lang="tr"> <!-- HTML belgesi başlar; dil Türkçe -->
+<head> <!-- Sayfa bilgileri -->
+    <meta charset="UTF-8"> <!-- Türkçe karakter desteği -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Telefona uyum -->
+    <title>İletişim - TEKNOFEST Çip Tasarım Takımı</title> <!-- Sekme başlığı -->
+    <link rel="stylesheet" href="stil.css"> <!-- Ortak CSS dosyası -->
+</head> 
+<body> <!-- Görünen içerik başlar -->
 
-    <header>
-        <h1>TEKNOFEST Çip Tasarım Takımı</h1>
-        <p>İstek, Öneri ve Şikayetleriniz İçin Bize Ulaşın</p>
-    </header>
+    <header> <!-- Üst başlık alanı -->
+        <h1>TEKNOFEST Çip Tasarım Takımı</h1> <!-- Ana başlık -->
+        <p>İstek ve Şikayetleriniz İçin Bize Ulaşın</p> <!-- Alt başlık -->
+    </header> 
+    <!--5 . hafta değişiklik-->
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Ana Sayfa</a></li>
-            <li><a href="kurallar.html">Kurallar</a></li>
-            <li><a href="raporlar.html">Raporlar</a></li>
-            <li><a href="ekibimiz.html">Ekibimiz</a></li>
-            <li><a href="katil.html">Katıl / Başvuru</a></li>
-            <li><a href="iletisim.html" class="aktif">İletişim</a></li>
-        </ul>
-    </nav>
+    <nav> <!-- Menü alanı -->
+        <button class="menu-btn" type="button">☰ Menü</button> <!-- 5. HAFTA: Hamburger butonu -->
+        <ul id="menu"> <!-- Menü listesi -->
+            <li><a href="index.html">Ana Sayfa</a></li> <!-- Ana sayfa linki -->
+            <li><a href="kurallar.html">Kurallar</a></li> <!-- Kurallar linki -->
+            <li><a href="raporlar.html">Raporlar</a></li> <!-- Raporlar linki -->
+            <li><a href="ekibimiz.html">Ekibimiz</a></li> <!-- Ekibimiz linki -->
+            <li><a href="katil.html">Katıl / Başvuru</a></li> <!-- Başvuru linki -->
+            <li><a href="iletisim.html" class="aktif">İletişim</a></li> <!-- Bu sayfa (aktif) -->
+        </ul> <!-- Menü listesinin sonu -->
+    </nav> <!-- nav'ın sonu -->
 
-    <main>
-        <section>
-            <h2>İletişim Bilgileri</h2>
-            <p><strong>E-posta:</strong> <a href="mailto:pekdemirm030@gmail.com">pekdemirm030@gmail.com</a></p>
-            <p><strong>Gmail ile yaz:</strong> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=pekdemirm030@gmail.com" target="_blank">Gmail'de yeni ileti aç</a></p>
-            <p class="bilgi-kutu">Yarışmanın kendisiyle ilgili resmi sorular için TEKNOFEST'in adresi: iletisim@teknofest.org</p>
-        </section>
+    <main> <!-- Ana içerik -->
+        <section> <!-- Form bölümü -->
+            <h2>İstek / Şikayet Formu</h2> <!-- Bölüm başlığı -->
+            <p>E-posta: <a href="mailto:pekdemirm030@gmail.com">pekdemirm030@gmail.com</a></p> <!-- mailto: tıklanınca e-posta uygulaması açılır -->
 
-        <section>
-            <h2>İstek / Şikayet Formu</h2>
-            <!-- 4. HAFTA: Form gönderilince bilgisayardaki e-posta uygulaması
-                 hazır bir iletiyle açılır (mailto). İleride JS ile geliştirilecek. -->
-            <form action="mailto:pekdemirm030@gmail.com" method="post" enctype="text/plain">
+            <form action="mailto:pekdemirm030@gmail.com" method="post" enctype="text/plain"> <!-- Gönderilince e-posta uygulaması bu adrese açılır; text/plain: veriler düz yazı olur -->
 
-                <div class="form-satir">
-                    <div>
-                        <label for="isim">Adınız Soyadınız <span class="zorunlu">*</span></label>
-                        <input type="text" id="isim" name="isim" placeholder="Adınızı girin" required minlength="3" maxlength="60">
-                    </div>
-                    <div>
-                        <label for="eposta">E-posta Adresiniz <span class="zorunlu">*</span></label>
-                        <input type="email" id="eposta" name="eposta" placeholder="ornek@mail.com" required>
-                    </div>
-                </div>
+                <label for="isim">Adınız Soyadınız <span class="zorunlu">*</span></label> <!-- İsim etiketi -->
+                <input type="text" id="isim" name="isim" required minlength="3"> <!-- required: zorunlu; en az 3 harf -->
 
-                <label>Mesaj Türü <span class="zorunlu">*</span></label>
-                <div class="secenekler">
-                    <label><input type="radio" name="tur" value="istek" required> İstek / Öneri</label>
-                    <label><input type="radio" name="tur" value="sikayet"> Şikayet</label>
-                    <label><input type="radio" name="tur" value="soru"> Soru</label>
-                    <label><input type="radio" name="tur" value="isbirligi"> İş Birliği</label>
-                </div>
+                <label for="eposta">E-posta Adresiniz <span class="zorunlu">*</span></label> <!-- E-posta etiketi -->
+                <input type="email" id="eposta" name="eposta" required> <!-- type="email": e-posta formatı kontrol edilir -->
 
-                <label for="konu">Konu <span class="zorunlu">*</span></label>
-                <input type="text" id="konu" name="konu" placeholder="Örn: Sitedeki bir bağlantı çalışmıyor" required maxlength="100">
+                <label>Mesaj Türü <span class="zorunlu">*</span></label> <!-- Radio grubu başlığı -->
+                <div class="secenekler"> <!-- Seçenek kutusu -->
+                    <label><input type="radio" name="tur" value="istek" required> İstek</label> <!-- Seçenek -->
+                    <label><input type="radio" name="tur" value="sikayet"> Şikayet</label> <!-- Seçenek -->
+                    <label><input type="radio" name="tur" value="soru"> Soru</label> <!-- Seçenek -->
+                </div> <!-- secenekler'in sonu -->
 
-                <label for="mesaj">Mesajınız <span class="zorunlu">*</span></label>
-                <textarea id="mesaj" name="mesaj" rows="5" placeholder="Mesajınızı buraya yazabilirsiniz..." required minlength="10" maxlength="1000"></textarea>
-                <small class="ipucu">En az 10 karakter.</small>
+                <label for="mesaj">Mesajınız <span class="zorunlu">*</span></label> <!-- Mesaj etiketi -->
+                <textarea id="mesaj" name="mesaj" rows="5" required minlength="10"></textarea> <!-- Çok satırlı alan; en az 10 karakter -->
 
-                <div class="form-butonlar">
-                    <button type="submit">Mesajı Gönder</button>
-                    <button type="reset" class="btn-ikincil">Temizle</button>
-                </div>
-            </form>
-        </section>
-    </main>
+                <button type="submit">Mesajı Gönder</button> <!-- Formu gönderir -->
+            </form> <!-- Formun sonu -->
+        </section> <!-- Form bölümünün sonu -->
+    </main> <!-- main'in sonu -->
 
-    <footer>
-        <p>&copy; 2026 TEKNOFEST Çip Tasarım Takımı | ÖGE Takımı</p>
-    </footer>
+    <footer> <!-- Alt bilgi -->
+        <p>&copy; 2026 TEKNOFEST Çip Tasarım Takımı | ÖGE Takımı</p> <!-- Telif yazısı -->
+    </footer> <!-- footer'ın sonu -->
+<!--5 . hafta değişiklik-->
 
-</body>
-</html>
+    <script src="script.js" defer></script> <!-- 5. HAFTA: JavaScript dosyası -->
+</body> <!-- body'nin sonu -->
+</html> <!-- HTML belgesinin sonu -->
