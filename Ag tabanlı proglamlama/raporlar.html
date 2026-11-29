@@ -1,183 +1,84 @@
 <!DOCTYPE html>
-<html lang="tr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Şartname, Şablonlar ve Raporlar - TEKNOFEST Çip Tasarım</title>
-    <link rel="stylesheet" href="stil.css">
+<html lang="tr"> <!-- HTML belgesi başlar; dil Türkçe -->
+<head> <!-- Sayfa bilgileri -->
+    <meta charset="UTF-8"> <!-- Türkçe karakter desteği -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Telefona uyum -->
+    <title>Şablonlar ve Raporlar - TEKNOFEST Çip Tasarım</title> <!-- Sekme başlığı -->
+    <link rel="stylesheet" href="stil.css"> <!-- Ortak CSS dosyası -->
 </head>
-<body>
+<body> 
 
-    <header>
-        <h1>TEKNOFEST Çip Tasarım Takımı</h1>
-        <p>Şartname, Rapor Şablonları ve Geçmiş Yıl Raporları</p>
-    </header>
+    <header> <!-- Üst başlık alanı -->
+        <h1>TEKNOFEST Çip Tasarım Takımı</h1> <!-- Ana başlık -->
+        <p>Şartname, Rapor Şablonları ve Geçmiş Yıl Raporları</p> <!-- Alt başlık -->
+    </header> 
+   
+    <!--5 . hafta değişiklik-->
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Ana Sayfa</a></li>
-            <li><a href="kurallar.html">Kurallar</a></li>
-            <li><a href="raporlar.html" class="aktif">Raporlar</a></li>
-            <li><a href="ekibimiz.html">Ekibimiz</a></li>
-            <li><a href="katil.html">Katıl / Başvuru</a></li>
-            <li><a href="iletisim.html">İletişim</a></li>
+    <nav> <!-- Menü alanı -->
+        <button class="menu-btn" type="button">☰ Menü</button> <!-- 5. HAFTA: Hamburger butonu -->
+        <ul id="menu"> <!-- Menü listesi -->
+            <li><a href="index.html">Ana Sayfa</a></li> <!-- Ana sayfa linki -->
+            <li><a href="kurallar.html">Kurallar</a></li> <!-- Kurallar linki -->
+            <li><a href="raporlar.html" class="aktif">Raporlar</a></li> <!-- Bu sayfa (aktif) -->
+            <li><a href="ekibimiz.html">Ekibimiz</a></li> <!-- Ekibimiz linki -->
+            <li><a href="katil.html">Katıl / Başvuru</a></li> <!-- Başvuru linki -->
+            <li><a href="iletisim.html">İletişim</a></li> <!-- İletişim linki -->
         </ul>
-    </nav>
+    </nav> 
 
-    <!-- 4. HAFTA: Örnek (#) bağlantılar gerçek dosyalarla değiştirildi.
-         Tüm belgeler "dosyalar" klasöründe duruyor. -->
-    <main>
-        <section>
-            <h2>Resmi Şartname</h2>
-            <div class="tablo-kutu">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Belge</th>
-                            <th>Açıklama</th>
-                            <th>Dosya</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>2026 Teknik Şartname (v1.3)</td>
-                            <td>Takvim, katılım kuralları, puanlama ve tasarım isterleri. Özeti <a href="kurallar.html">Kurallar</a> sayfasında.</td>
-                            <td><a href="dosyalar/sartname-2026.pdf" target="_blank" class="btn btn-kucuk">PDF Aç</a></td>
-                        </tr>
-                    </tbody>
-                </table>
+    <main> <!-- Ana içerik; belgeler "dosyalar" klasöründe -->
+
+        <section> <!-- 1. bölüm: Şablonlar -->
+            <h2>2026 Rapor ve Sunum Şablonları</h2> <!-- Bölüm başlığı -->
+            <div class="tablo-kutu"> <!-- Telefonda yana kaydırma kutusu -->
+                <table> <!-- Tablo başlar -->
+                    <thead> <!-- Başlık bölümü -->
+                        <tr><th>Şablon</th><th>Kategori</th><th>İndir</th></tr> <!-- Başlık satırı -->
+                    </thead> <!-- thead'in sonu -->
+                    <tbody> <!-- Veri bölümü; download: dosya açılmadan direkt indirilir -->
+                        <tr><td>Ön Tasarım Raporu (ÖTR)</td><td>Analog</td><td><a href="dosyalar/otr-sablonu-analog-2026.docx" download class="btn">İndir</a></td></tr> <!-- ÖTR analog şablonu -->
+                        <tr><td>Ön Tasarım Raporu (ÖTR)</td><td>Mikrodenetleyici</td><td><a href="dosyalar/otr-sablonu-mikrodenetleyici-2026.docx" download class="btn">İndir</a></td></tr> <!-- ÖTR mikro şablonu -->
+                        <tr><td>Detay Tasarım Raporu (DTR)</td><td>Analog</td><td><a href="dosyalar/dtr-sablonu-analog-2026.docx" download class="btn">İndir</a></td></tr> <!-- DTR analog şablonu -->
+                        <tr><td>Detay Tasarım Raporu (DTR)</td><td>Mikrodenetleyici</td><td><a href="dosyalar/dtr-sablonu-mikrodenetleyici-2026.docx" download class="btn">İndir</a></td></tr> <!-- DTR mikro şablonu -->
+                        <tr><td>Sunum Taslağı</td><td>Analog</td><td><a href="dosyalar/sunum-taslagi-analog-2026.pptx" download class="btn">İndir</a></td></tr> <!-- Analog sunum taslağı -->
+                        <tr><td>Sunum Taslağı</td><td>Mikrodenetleyici</td><td><a href="dosyalar/sunum-taslagi-mikrodenetleyici-2026.pptx" download class="btn">İndir</a></td></tr> <!-- Mikro sunum taslağı -->
+                    </tbody> 
+                </table> 
             </div>
-        </section>
+        </section> 
 
-        <section>
-            <h2>2026 Rapor ve Sunum Şablonları</h2>
-            <p>Raporlar bu şablonlara uygun hazırlanmalı ve PDF olarak yüklenmelidir.</p>
-            <div class="tablo-kutu">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Şablon</th>
-                            <th>Kategori</th>
-                            <th>Biçim</th>
-                            <th>İndir</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Ön Tasarım Raporu (ÖTR)</td>
-                            <td>Analog</td>
-                            <td>Word</td>
-                            <td><a href="dosyalar/otr-sablonu-analog-2026.docx" download class="btn btn-kucuk">İndir</a></td>
-                        </tr>
-                        <tr>
-                            <td>Ön Tasarım Raporu (ÖTR)</td>
-                            <td>Mikrodenetleyici</td>
-                            <td>Word</td>
-                            <td><a href="dosyalar/otr-sablonu-mikrodenetleyici-2026.docx" download class="btn btn-kucuk">İndir</a></td>
-                        </tr>
-                        <tr>
-                            <td>Detay Tasarım Raporu (DTR)</td>
-                            <td>Analog</td>
-                            <td>Word</td>
-                            <td><a href="dosyalar/dtr-sablonu-analog-2026.docx" download class="btn btn-kucuk">İndir</a></td>
-                        </tr>
-                        <tr>
-                            <td>Detay Tasarım Raporu (DTR)</td>
-                            <td>Mikrodenetleyici</td>
-                            <td>Word</td>
-                            <td><a href="dosyalar/dtr-sablonu-mikrodenetleyici-2026.docx" download class="btn btn-kucuk">İndir</a></td>
-                        </tr>
-                        <tr>
-                            <td>Final Sunum Taslağı</td>
-                            <td>Analog</td>
-                            <td>PowerPoint</td>
-                            <td><a href="dosyalar/sunum-taslagi-analog-2026.pptx" download class="btn btn-kucuk">İndir</a></td>
-                        </tr>
-                        <tr>
-                            <td>Final Sunum Taslağı</td>
-                            <td>Mikrodenetleyici</td>
-                            <td>PowerPoint</td>
-                            <td><a href="dosyalar/sunum-taslagi-mikrodenetleyici-2026.pptx" download class="btn btn-kucuk">İndir</a></td>
-                        </tr>
+        <section> <!-- 2. bölüm: Geçmiş raporlar -->
+            <h2>Geçmiş Yıl Raporları (2022 – Analog)</h2> <!-- Bölüm başlığı -->
+            <div class="tablo-kutu"> <!-- Kaydırma kutusu -->
+                <table> <!-- Tablo başlar -->
+                    <thead> <!-- Başlık bölümü -->
+                        <tr><th>Takım</th><th>Proje</th><th>İncele</th></tr> <!-- Başlık satırı -->
+                    </thead> <!-- thead'in sonu -->
+                    <tbody> <!-- Veri bölümü; target="_blank": PDF yeni sekmede açılır -->
+                        <tr><td>CHIPWARE</td><td>Anti Noise</td><td><a href="dosyalar/2022-analog-chipware.pdf" target="_blank" class="btn">PDF Aç</a></td></tr> <!-- CHIPWARE raporu -->
+                        <tr><td>İTÜ VLSI</td><td>LTE için aktif süzgeç</td><td><a href="dosyalar/2022-analog-itu-vlsi.pdf" target="_blank" class="btn">PDF Aç</a></td></tr> <!-- İTÜ VLSI raporu -->
+                        <tr><td>GATE</td><td>ANİBAL</td><td><a href="dosyalar/2022-analog-gate-anibal.pdf" target="_blank" class="btn">PDF Aç</a></td></tr> <!-- GATE raporu -->
+                        <tr><td>Küp-X</td><td>CHEEF-X</td><td><a href="dosyalar/2022-analog-kup-x.pdf" target="_blank" class="btn">PDF Aç</a></td></tr> <!-- Küp-X raporu -->
                     </tbody>
-                </table>
-            </div>
-        </section>
+                </table> 
+            </div> 
+        </section> 
 
-        <section>
-            <h2>Geçmiş Yıl Raporları (2022 – Analog Kategorisi)</h2>
-            <p>Yarışmanın ilk yılında analog kategorisinde rapor hazırlayan takımların raporları. Kendi raporumuzu yazarken yapı ve anlatım için örnek alıyoruz.</p>
-            <div class="tablo-kutu">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Takım</th>
-                            <th>Proje</th>
-                            <th>Sayfa</th>
-                            <th>İncele</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>CHIPWARE</td>
-                            <td>Anti Noise</td>
-                            <td>20</td>
-                            <td><a href="dosyalar/2022-analog-chipware.pdf" target="_blank" class="btn btn-kucuk">PDF Aç</a></td>
-                        </tr>
-                        <tr>
-                            <td>İTÜ VLSI</td>
-                            <td>LTE standardı için 4. dereceden çift bant alçak geçiren aktif süzgeç</td>
-                            <td>22</td>
-                            <td><a href="dosyalar/2022-analog-itu-vlsi.pdf" target="_blank" class="btn btn-kucuk">PDF Aç</a></td>
-                        </tr>
-                        <tr>
-                            <td>GATE</td>
-                            <td>ANİBAL</td>
-                            <td>15</td>
-                            <td><a href="dosyalar/2022-analog-gate-anibal.pdf" target="_blank" class="btn btn-kucuk">PDF Aç</a></td>
-                        </tr>
-                        <tr>
-                            <td>Küp-X</td>
-                            <td>CHEEF-X</td>
-                            <td>29</td>
-                            <td><a href="dosyalar/2022-analog-kup-x.pdf" target="_blank" class="btn btn-kucuk">PDF Aç</a></td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-            <p class="bilgi-kutu">Şartnameye göre geçmiş yıl raporlarından alıntı yapılırsa kaynak gösterilmelidir; kopyalama tespit edilirse takım elenir.</p>
-        </section>
+        <section> <!-- 3. bölüm: Şartname ve plan -->
+            <h2>Şartname ve Plan Belgemiz</h2> <!-- Bölüm başlığı -->
+            <p><a href="dosyalar/sartname-2026.pdf" target="_blank">2026 Teknik Şartname (PDF)</a></p> <!-- Şartname linki -->
+            <p><a href="dosyalar/plan-belgesi.pdf" target="_blank">9 Haftalık Plan Belgemiz (PDF)</a></p> <!-- Plan belgesi linki -->
+        </section> 
 
-        <section>
-            <h2>Kendi Proje Belgemiz</h2>
-            <div class="tablo-kutu">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Belge</th>
-                            <th>Açıklama</th>
-                            <th>İncele</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Plan Belgesi (2026)</td>
-                            <td>BLM2537 dönemi 9 haftalık web sitesi geliştirme yol haritamız</td>
-                            <td><a href="dosyalar/plan-belgesi.pdf" target="_blank" class="btn btn-kucuk">PDF Aç</a></td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
+    </main> <!-- main'in sonu -->
 
-        <div style="margin-top: 30px; text-align: center;">
-            <a href="index.html" class="btn">Ana Sayfaya Dön</a>
-        </div>
-    </main>
+    <footer> <!-- Alt bilgi -->
+        <p>&copy; 2026 TEKNOFEST Çip Tasarım Takımı | ÖGE Takımı</p> <!-- Telif yazısı -->
+    </footer> 
 
-    <footer>
-        <p>&copy; 2026 TEKNOFEST Çip Tasarım | ÖGE Takımı</p>
-    </footer>
+    <!--5 . hafta değişiklik-->
 
-</body>
-</html>
+    <script src="script.js" defer></script> <!-- 5. HAFTA: JavaScript dosyası -->
+</boddy>
+</html> 
