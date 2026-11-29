@@ -1,153 +1,115 @@
 <!DOCTYPE html>
-<html lang="tr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Takıma Katıl - TEKNOFEST Çip Tasarım Takımı</title>
-    <link rel="stylesheet" href="stil.css">
-</head>
-<body>
+<html lang="tr"> <!-- HTML belgesi başlar; dil Türkçe -->
+<head> <!-- Sayfa bilgileri -->
+    <meta charset="UTF-8"> <!-- Türkçe karakter desteği -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Telefona uyum -->
+    <title>Takıma Katıl - TEKNOFEST Çip Tasarım Takımı</title> <!-- Sekme başlığı -->
+    <link rel="stylesheet" href="stil.css"> <!-- Ortak CSS dosyası -->
+</head> 
+<body> 
 
-    <header>
-        <h1>TEKNOFEST Çip Tasarım Takımı</h1>
-        <p>Ekibimize Katılmak İçin Başvuru Formu</p>
-    </header>
+    <header> <!-- Üst başlık alanı -->
+        <h1>TEKNOFEST Çip Tasarım Takımı</h1> <!-- Ana başlık -->
+        <p>Ekibimize Katılmak İçin Başvuru Formu</p> <!-- Alt başlık -->
+    </header> 
+    <!--5 . hafta değişiklik-->
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Ana Sayfa</a></li>
-            <li><a href="kurallar.html">Kurallar</a></li>
-            <li><a href="raporlar.html">Raporlar</a></li>
-            <li><a href="ekibimiz.html">Ekibimiz</a></li>
-            <li><a href="katil.html" class="aktif">Katıl / Başvuru</a></li>
-            <li><a href="iletisim.html">İletişim</a></li>
-        </ul>
-    </nav>
 
-    <main>
-        <section>
-            <h2>Üye Başvuru Formu</h2>
-            <p>RTL tasarım, analog devre, doğrulama ya da web/raporlama alanlarından birinde katkı vermek istiyorsan formu doldur. Takım kadromuzu <a href="ekibimiz.html">Ekibimiz</a> sayfasında görebilirsin.</p>
-            <p class="bilgi-kutu">Şartnameye göre bir takım en fazla 5 kişiden oluşabilir. <span class="zorunlu">*</span> işaretli alanlar zorunludur.</p>
+    <nav> <!-- Menü alanı -->
+        <button class="menu-btn" type="button">☰ Menü</button> <!-- 5. HAFTA: Hamburger butonu -->
+        <ul id="menu"> <!-- Menü listesi -->
+            <li><a href="index.html">Ana Sayfa</a></li> <!-- Ana sayfa linki -->
+            <li><a href="kurallar.html">Kurallar</a></li> <!-- Kurallar linki -->
+            <li><a href="raporlar.html">Raporlar</a></li> <!-- Raporlar linki -->
+            <li><a href="ekibimiz.html">Ekibimiz</a></li> <!-- Ekibimiz linki -->
+            <li><a href="katil.html" class="aktif">Katıl / Başvuru</a></li> <!-- Bu sayfa (aktif) -->
+            <li><a href="iletisim.html">İletişim</a></li> <!-- İletişim linki -->
+        </ul> 
+    </nav> 
 
-            <!-- 4. HAFTA: Form HTML5 doğrulamaları ile detaylandırıldı
-                 (required, type="email", pattern, minlength/maxlength, accept).
-                 Gönderilen veriler 6. haftada JavaScript ile localStorage'a kaydedilecek. -->
-            <form action="#" method="post" enctype="multipart/form-data">
+    <main> <!-- Ana içerik -->
+        <section> <!-- Form bölümü -->
+            <h2>Üye Başvuru Formu</h2> <!-- Bölüm başlığı -->
+            <p><span class="zorunlu">*</span> işaretli alanlar zorunludur.</p> <!-- Kırmızı yıldız açıklaması -->
 
-                <fieldset>
-                    <legend>Kişisel Bilgiler</legend>
+            <!-- 4. HAFTA: HTML5 doğrulamalı form -->
+            <form action="#" method="post" enctype="multipart/form-data"> <!-- action="#": şimdilik bir yere göndermez; enctype: dosya yüklemek için gerekli -->
 
-                    <label for="adsoyad">Ad Soyad <span class="zorunlu">*</span></label>
-                    <input type="text" id="adsoyad" name="adsoyad"
-                           placeholder="Örn: Ayşe Yılmaz"
-                           required minlength="5" maxlength="60"
-                           pattern="[A-Za-zÇĞİÖŞÜçğıöşü ]+"
-                           title="Sadece harf ve boşluk kullanın (en az 5 karakter)"
-                           autocomplete="name">
+                <fieldset> <!-- 1. grup: kişisel bilgiler (çerçeveli kutu) -->
+                    <legend>Kişisel Bilgiler</legend> <!-- Grubun başlığı -->
 
-                    <div class="form-satir">
-                        <div>
-                            <label for="eposta">E-posta <span class="zorunlu">*</span></label>
-                            <input type="email" id="eposta" name="eposta"
-                                   placeholder="ornek@mail.com" required autocomplete="email">
-                        </div>
-                        <div>
-                            <label for="telefon">Telefon</label>
-                            <input type="tel" id="telefon" name="telefon"
-                                   placeholder="05XXXXXXXXX"
-                                   pattern="05[0-9]{9}"
-                                   title="05 ile başlayan 11 haneli numara girin"
-                                   autocomplete="tel">
-                        </div>
-                    </div>
-                </fieldset>
+                    <label for="adsoyad">Ad Soyad <span class="zorunlu">*</span></label> <!-- for="adsoyad": yazıya tıklayınca aynı id'li kutu seçilir -->
+                    <input type="text" id="adsoyad" name="adsoyad" required minlength="5" pattern="[A-Za-zÇĞİÖŞÜçğıöşü ]+" placeholder="Örn: Ayşe Yılmaz"> <!-- required: boş geçilemez; minlength: en az 5 harf; pattern: sadece harf ve boşluk -->
 
-                <fieldset>
-                    <legend>Öğrenim Bilgileri</legend>
+                    <label for="eposta">E-posta <span class="zorunlu">*</span></label> <!-- E-posta etiketi -->
+                    <input type="email" id="eposta" name="eposta" required placeholder="ornek@mail.com"> <!-- type="email": @ olmayan adres kabul edilmez -->
 
-                    <div class="form-satir">
-                        <div>
-                            <label for="ogrno">Öğrenci Numarası <span class="zorunlu">*</span></label>
-                            <input type="text" id="ogrno" name="ogrno"
-                                   placeholder="Örn: 25290128"
-                                   required pattern="[0-9]{8,11}" inputmode="numeric"
-                                   title="8-11 haneli, sadece rakam">
-                        </div>
-                        <div>
-                            <label for="bolum">Bölüm <span class="zorunlu">*</span></label>
-                            <select id="bolum" name="bolum" required>
-                                <option value="">-- Bölüm seçin --</option>
-                                <option value="bilgisayar">Bilgisayar Mühendisliği</option>
-                                <option value="elektrik-elektronik">Elektrik-Elektronik Mühendisliği</option>
-                                <option value="elektronik-hab">Elektronik ve Haberleşme Mühendisliği</option>
-                                <option value="yazilim">Yazılım Mühendisliği</option>
-                                <option value="fizik">Fizik / Fizik Mühendisliği</option>
-                                <option value="diger">Diğer</option>
-                            </select>
-                        </div>
-                    </div>
+                    <label for="telefon">Telefon</label> <!-- Telefon etiketi (zorunlu değil) -->
+                    <input type="tel" id="telefon" name="telefon" pattern="05[0-9]{9}" placeholder="05XXXXXXXXX"> <!-- pattern: 05 ile başlayan 11 hane -->
+                </fieldset> <!-- 1. grubun sonu -->
 
-                    <label>Öğrenim Düzeyi <span class="zorunlu">*</span></label>
-                    <div class="secenekler">
-                        <label><input type="radio" name="duzey" value="onlisans" required> Ön Lisans</label>
-                        <label><input type="radio" name="duzey" value="lisans"> Lisans</label>
-                        <label><input type="radio" name="duzey" value="yukseklisans"> Yüksek Lisans</label>
-                    </div>
+                <fieldset> <!-- 2. grup: öğrenim bilgileri -->
+                    <legend>Öğrenim Bilgileri</legend> <!-- Grubun başlığı -->
 
-                    <label for="sinif">Sınıf</label>
-                    <input type="number" id="sinif" name="sinif" min="1" max="6" placeholder="1-6">
-                </fieldset>
+                    <label for="ogrno">Öğrenci Numarası <span class="zorunlu">*</span></label> <!-- Öğrenci no etiketi -->
+                    <input type="text" id="ogrno" name="ogrno" required pattern="[0-9]{8,11}" placeholder="Örn: 25290128"> <!-- pattern: sadece rakam, 8-11 hane -->
 
-                <fieldset>
-                    <legend>Takımdaki Rolün</legend>
+                    <label for="bolum">Bölüm <span class="zorunlu">*</span></label> <!-- Bölüm etiketi -->
+                    <select id="bolum" name="bolum" required> <!-- select: açılır liste; required: seçim zorunlu -->
+                        <option value="">-- Bölüm seçin --</option> <!-- value="" boş olduğu için seçilmeden gönderilemez -->
+                        <option value="bilgisayar">Bilgisayar Mühendisliği</option> <!-- Seçenek -->
+                        <option value="elektrik-elektronik">Elektrik-Elektronik Mühendisliği</option> <!-- Seçenek -->
+                        <option value="yazilim">Yazılım Mühendisliği</option> <!-- Seçenek -->
+                        <option value="diger">Diğer</option> <!-- Seçenek -->
+                    </select> <!-- Açılır listenin sonu -->
 
-                    <label>Hangi kategoride çalışmak istersin? <span class="zorunlu">*</span></label>
-                    <div class="secenekler">
-                        <label><input type="radio" name="kategori" value="analog" required> Analog Tasarım</label>
-                        <label><input type="radio" name="kategori" value="mikrodenetleyici"> Mikrodenetleyici Tasarım</label>
-                        <label><input type="radio" name="kategori" value="farketmez"> Fark etmez</label>
-                    </div>
+                    <label>Öğrenim Düzeyi <span class="zorunlu">*</span></label> <!-- Radio grubu başlığı -->
+                    <div class="secenekler"> <!-- Seçenekleri yan yana tutan kutu -->
+                        <label><input type="radio" name="duzey" value="onlisans" required> Ön Lisans</label> <!-- radio: aynı name'den sadece biri seçilir; required ilkine yazılır -->
+                        <label><input type="radio" name="duzey" value="lisans"> Lisans</label> <!-- Seçenek -->
+                        <label><input type="radio" name="duzey" value="yukseklisans"> Yüksek Lisans</label> <!-- Seçenek -->
+                    </div> <!-- secenekler'in sonu -->
+                </fieldset> <!-- 2. grubun sonu -->
 
-                    <label>İlgi alanların</label>
-                    <div class="secenekler">
-                        <label><input type="checkbox" name="ilgi" value="rtl"> RTL / Verilog</label>
-                        <label><input type="checkbox" name="ilgi" value="dogrulama"> Doğrulama / Test</label>
-                        <label><input type="checkbox" name="ilgi" value="fpga"> FPGA</label>
-                        <label><input type="checkbox" name="ilgi" value="analog"> Analog Devre</label>
-                        <label><input type="checkbox" name="ilgi" value="fiziksel"> Fiziksel Tasarım (GDSII)</label>
-                        <label><input type="checkbox" name="ilgi" value="rapor"> Rapor / Web</label>
-                    </div>
+                <fieldset> <!-- 3. grup: takımdaki rol -->
+                    <legend>Takımdaki Rolün</legend> <!-- Grubun başlığı -->
 
-                    <label for="deneyim">Kendini kısaca anlat <span class="zorunlu">*</span></label>
-                    <textarea id="deneyim" name="deneyim" rows="5"
-                              placeholder="Daha önce yaptığın projeler, bildiğin araçlar (Verilog, LTspice, Vivado vb.)..."
-                              required minlength="30" maxlength="500"></textarea>
-                    <small class="ipucu">En az 30, en fazla 500 karakter.</small>
+                    <label>Kategori <span class="zorunlu">*</span></label> <!-- Radio grubu başlığı -->
+                    <div class="secenekler"> <!-- Seçenek kutusu -->
+                        <label><input type="radio" name="kategori" value="analog" required> Analog</label> <!-- Seçenek -->
+                        <label><input type="radio" name="kategori" value="mikro"> Mikrodenetleyici</label> <!-- Seçenek -->
+                    </div> <!-- secenekler'in sonu -->
 
-                    <label for="cv">CV Yükle (PDF) <span class="zorunlu">*</span></label>
-                    <input type="file" id="cv" name="cv" accept=".pdf,application/pdf" required>
-                    <small class="ipucu">Sadece PDF dosyası kabul edilir.</small>
-                </fieldset>
+                    <label>İlgi Alanların</label> <!-- Checkbox grubu başlığı -->
+                    <div class="secenekler"> <!-- Seçenek kutusu -->
+                        <label><input type="checkbox" name="ilgi" value="rtl"> RTL / Verilog</label> <!-- checkbox: birden fazla seçilebilir -->
+                        <label><input type="checkbox" name="ilgi" value="fpga"> FPGA</label> <!-- Seçenek -->
+                        <label><input type="checkbox" name="ilgi" value="analog"> Analog Devre</label> <!-- Seçenek -->
+                        <label><input type="checkbox" name="ilgi" value="test"> Doğrulama / Test</label> <!-- Seçenek -->
+                    </div> <!-- secenekler'in sonu -->
 
-                <div class="secenekler">
-                    <label>
-                        <input type="checkbox" name="onay" required>
-                        Bilgilerimin takım başvurusu için kullanılmasını kabul ediyorum. <span class="zorunlu">*</span>
-                    </label>
-                </div>
+                    <label for="deneyim">Kendini Kısaca Anlat <span class="zorunlu">*</span></label> <!-- Metin alanı etiketi -->
+                    <textarea id="deneyim" name="deneyim" rows="4" required minlength="30" maxlength="500"></textarea> <!-- textarea: çok satırlı alan; en az 30, en fazla 500 karakter -->
 
-                <div class="form-butonlar">
-                    <button type="submit">Başvuruyu Gönder</button>
-                    <button type="reset" class="btn-ikincil">Formu Temizle</button>
-                </div>
-            </form>
-        </section>
-    </main>
+                    <label for="cv">CV Yükle (PDF) <span class="zorunlu">*</span></label> <!-- Dosya etiketi -->
+                    <input type="file" id="cv" name="cv" accept=".pdf" required> <!-- type="file": dosya seçme; accept: sadece PDF gösterilir -->
+                </fieldset> <!-- 3. grubun sonu -->
 
-    <footer>
-        <p>&copy; 2026 TEKNOFEST Çip Tasarım Takımı | ÖGE Takımı</p>
-    </footer>
+                <div class="secenekler"> <!-- Onay kutusu alanı -->
+                    <label><input type="checkbox" name="onay" required> Bilgilerimin başvuru için kullanılmasını kabul ediyorum. <span class="zorunlu">*</span></label> <!-- required: işaretlenmeden gönderilemez -->
+                </div> <!-- secenekler'in sonu -->
 
-</body>
-</html>
+                <button type="submit">Başvuruyu Gönder</button> <!-- submit: önce HTML5 kurallarını kontrol eder, sonra gönderir -->
+                <button type="reset">Formu Temizle</button> <!-- reset: tüm alanları temizler -->
+            </form> <!-- Formun sonu -->
+        </section> <!-- Form bölümünün sonu -->
+    </main> <!-- main'in sonu -->
+
+    <footer> <!-- Alt bilgi -->
+        <p>&copy; 2026 TEKNOFEST Çip Tasarım Takımı | ÖGE Takımı</p> <!-- Telif yazısı -->
+    </footer> <!-- footer'ın sonu -->
+<!--5 . hafta değişiklik-->
+
+    <script src="script.js" defer></script> <!-- 5. HAFTA: JavaScript dosyası (form uyarıları burada) -->
+</body> 
+</html> 
