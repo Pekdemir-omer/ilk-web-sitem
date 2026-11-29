@@ -1,170 +1,162 @@
 <!DOCTYPE html>
-<html lang="tr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yarışma Kuralları ve Şartname - TEKNOFEST Çip Tasarımı</title>
-    <link rel="stylesheet" href="stil.css">
-</head>
-<body>
+<html lang="tr"> <!-- HTML belgesi başlar; sayfa dili Türkçe -->
+<head> <!-- Sayfa bilgileri (ekranda görünmez) -->
+    <meta charset="UTF-8"> <!-- Türkçe karakterler düzgün görünsün -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Telefona uyum -->
+    <title>Yarışma Kuralları - TEKNOFEST Çip Tasarımı</title> <!-- Sekme başlığı -->
+    <link rel="stylesheet" href="stil.css"> <!-- Ortak CSS dosyası -->
+</head> 
+<body> <!-- Görünen içerik başlar -->
 
-    <header>
-        <h1>TEKNOFEST Çip Tasarım Takımı</h1>
-        <p>Yarışma Kuralları, Teknik Kriterler ve Resmi Dokümanlar</p>
-    </header>
+    <header> <!-- Üst başlık alanı -->
+        <h1>TEKNOFEST Çip Tasarım Takımı</h1> <!-- Ana başlık -->
+        <p>Yarışma Kuralları, Takvim ve Puanlama</p> <!-- Alt başlık -->
+    </header> <!-- header'ın sonu -->
 
-    <!-- 4. HAFTA: Tüm sayfalarda aynı menü, bulunduğumuz sayfa "aktif" -->
-    <nav>
-        <ul>
-            <li><a href="index.html">Ana Sayfa</a></li>
-            <li><a href="kurallar.html" class="aktif">Kurallar</a></li>
-            <li><a href="raporlar.html">Raporlar</a></li>
-            <li><a href="ekibimiz.html">Ekibimiz</a></li>
-            <li><a href="katil.html">Katıl / Başvuru</a></li>
-            <li><a href="iletisim.html">İletişim</a></li>
-        </ul>
-    </nav>
+<!--5 . hafta değişiklik-->
 
-    <main>
-        <!-- 4. HAFTA: Bilgiler 2026 Teknik Şartname (v1.3, 27.04.2026) belgesinden alındı -->
-        <section>
-            <h2>Yarışma Hakkında</h2>
-            <p>Çip (Tümdevre) Tasarım Yarışması ilk kez 2022 yılında düzenlenmiştir. Ön lisans, lisans ve yüksek lisans öğrencilerinde mikroelektronik alanında farkındalık oluşturmayı ve tümdevre tasarımı konusunda bilgi birikimi kazandırmayı amaçlar. Yarışma iki kategoriden oluşur:</p>
+    <nav> <!-- Menü alanı -->
+        <button class="menu-btn" type="button">☰ Menü</button> <!-- 5. HAFTA: Hamburger butonu -->
+        <ul id="menu"> <!-- Menü listesi (JS id ile bulur) -->
+            <li><a href="index.html">Ana Sayfa</a></li> <!-- Ana sayfa linki -->
+            <li><a href="kurallar.html" class="aktif">Kurallar</a></li> <!-- Bu sayfa (aktif, kırmızı) -->
+            <li><a href="raporlar.html">Raporlar</a></li> <!-- Raporlar linki -->
+            <li><a href="ekibimiz.html">Ekibimiz</a></li> <!-- Ekibimiz linki -->
+            <li><a href="katil.html">Katıl / Başvuru</a></li> <!-- Başvuru linki -->
+            <li><a href="iletisim.html">İletişim</a></li> <!-- İletişim linki -->
+        </ul> <!-- Menü listesinin sonu -->
+    </nav> <!-- nav'ın sonu -->
 
-            <div class="tablo-kutu">
-                <table>
-                    <caption>Tablo 1 – Yarışma Kategorileri</caption>
-                    <thead>
-                        <tr>
-                            <th>Kategori</th>
-                            <th>Düzenleyen</th>
-                            <th>Beklenen Tasarım</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Analog Tasarım</td>
-                            <td>TÜBİTAK</td>
-                            <td>SerDes analog ön-uç ve bant aralığı referans gerilim devreleri</td>
-                        </tr>
-                        <tr>
-                            <td>Mikrodenetleyici Tasarım</td>
-                            <td>Yongatek Mikroelektronik</td>
-                            <td>Hazır işlemci çekirdeği ile çevre birimleri ve bellek içeren mikrodenetleyici; önce FPGA, sonra GDSII fiziksel tasarım</td>
-                        </tr>
+    <main> <!-- Ana içerik; 4. HAFTA: Şartname tabloları (2026 Teknik Şartname v1.3'ten) -->
+
+        <section> <!-- 1. bölüm: Kategoriler -->
+            <h2>Yarışma Kategorileri</h2> <!-- Bölüm başlığı -->
+            <div class="tablo-kutu"> <!-- Telefonda tablo taşarsa yana kaydırılır -->
+                <table> <!-- Tablo başlar -->
+                    <caption>Tablo 1 – Kategoriler</caption> <!-- caption: tablonun adı -->
+                    <thead> <!-- thead: başlık satırı bölümü -->
+                        <tr> <!-- tr: satır -->
+                            <th>Kategori</th> <!-- th: başlık hücresi -->
+                            <th>Düzenleyen</th> <!-- Başlık hücresi -->
+                            <th>Beklenen Tasarım</th> <!-- Başlık hücresi -->
+                        </tr> <!-- Satırın sonu -->
+                    </thead> <!-- thead'in sonu -->
+                    <tbody> <!-- tbody: veri satırları bölümü -->
+                        <tr> <!-- 1. veri satırı -->
+                            <td>Analog Tasarım</td> <!-- td: veri hücresi -->
+                            <td>TÜBİTAK</td> <!-- Düzenleyen kurum -->
+                            <td>SerDes analog ön-uç ve bant aralığı referans gerilim devreleri</td> <!-- Tasarım konusu -->
+                        </tr> <!-- Satırın sonu -->
+                        <tr> <!-- 2. veri satırı -->
+                            <td>Mikrodenetleyici Tasarım</td> <!-- Kategori adı -->
+                            <td>Yongatek Mikroelektronik</td> <!-- Düzenleyen kurum -->
+                            <td>Hazır işlemci çekirdeğiyle mikrodenetleyici; önce FPGA, sonra GDSII</td> <!-- Tasarım konusu -->
+                        </tr> 
                     </tbody>
-                </table>
+                </table> 
+            </div> 
+        </section> 
+
+        <section> <!-- 2. bölüm: Takvim -->
+            <h2>2026 Yarışma Takvimi</h2> <!-- Bölüm başlığı -->
+            <div class="tablo-kutu"> <!-- Kaydırma kutusu -->
+                <table> <!-- Tablo başlar -->
+                    <caption>Tablo 2 – Önemli Tarihler</caption> <!-- Tablonun adı -->
+                    <thead> <!-- Başlık bölümü -->
+                        <tr><th>Aşama</th><th>Tarih</th></tr> <!-- Başlık satırı: iki sütun -->
+                    </thead> <!-- thead'in sonu -->
+                    <tbody> <!-- Veri bölümü -->
+                        <tr><td>Son Başvuru</td><td>28.02.2026</td></tr> <!-- Satır: aşama ve tarihi -->
+                        <tr><td>ÖTR Son Teslim</td><td>16.03.2026 – 17.00</td></tr> <!-- Ön Tasarım Raporu teslimi -->
+                        <tr><td>ÖTR Sonuçları</td><td>12.04.2026</td></tr> <!-- Ön eleme sonucu -->
+                        <tr><td>DTR Son Teslim</td><td>07.06.2026 – 23.59</td></tr> <!-- Detay Tasarım Raporu teslimi -->
+                        <tr><td>Finalistlerin Açıklanması</td><td>26.06.2026</td></tr> <!-- Finale kalanlar -->
+                        <tr><td>Tasarımın Son Hali</td><td>31.07.2026 – 17.00</td></tr> <!-- Son teslim -->
+                        <tr><td>Final Sunumları</td><td>Ağustos – Eylül 2026</td></tr> <!-- Final -->
+                    </tbody> 
+                </table> 
             </div>
+        </section> 
+
+        <section> <!-- 3. bölüm: Katılım kuralları -->
+            <h2>Katılım Kuralları</h2> <!-- Bölüm başlığı -->
+            <div class="tablo-kutu"> <!-- Kaydırma kutusu -->
+                <table> <!-- Tablo başlar -->
+                    <caption>Tablo 3 – Takım Şartları</caption> <!-- Tablonun adı -->
+                    <thead> <!-- Başlık bölümü -->
+                        <tr><th>Konu</th><th>Kural</th></tr> <!-- Başlık satırı -->
+                    </thead> <!-- thead'in sonu -->
+                    <tbody> <!-- Veri bölümü -->
+                        <tr><td>Kimler katılabilir?</td><td>Ön lisans, lisans ve yüksek lisans öğrencileri</td></tr> <!-- Katılım şartı -->
+                        <tr><td>Takım büyüklüğü</td><td>Bireysel veya en fazla 5 kişi (danışman hariç)</td></tr> <!-- Üye sayısı -->
+                        <tr><td>Yüksek lisans öğrencisi</td><td>Bir takımda en fazla 2 kişi</td></tr> <!-- YL sınırı -->
+                        <tr><td>Danışman</td><td>Zorunlu değil, en fazla 1 kişi</td></tr> <!-- Danışman kuralı -->
+                        <tr><td>Tasarım sayısı</td><td>Her kategoriye yalnızca 1 tasarım</td></tr> <!-- Tasarım sınırı -->
+                    </tbody> 
+                </table> 
+            </div> 
+        </section> 
+
+        <section> <!-- 4. bölüm: Rapor kuralları -->
+            <h2>Rapor Yazım Kuralları</h2> <!-- Bölüm başlığı -->
+            <div class="tablo-kutu"> <!-- Kaydırma kutusu -->
+                <table> <!-- Tablo başlar -->
+                    <caption>Tablo 4 – ÖTR ve DTR Biçim Kuralları</caption> <!-- Tablonun adı -->
+                    <thead> <!-- Başlık bölümü -->
+                        <tr><th>Kriter</th><th>ÖTR</th><th>DTR</th></tr> <!-- Başlık satırı: üç sütun -->
+                    </thead> <!-- thead'in sonu -->
+                    <tbody> <!-- Veri bölümü -->
+                        <tr><td>En fazla sayfa</td><td>9</td><td>30</td></tr> <!-- Sayfa sınırları -->
+                        <tr><td>Sayfa düzeni</td><td colspan="2">A4, Calibri 11 punto, satır aralığı 1.15</td></tr> <!-- colspan="2": hücre iki sütunu kaplar -->
+                        <tr><td>Dosya</td><td colspan="2">PDF, en fazla 60 MB</td></tr> <!-- Dosya biçimi (iki sütun birleşik) -->
+                        <tr><td>Dil</td><td colspan="2">Türkçe veya İngilizce (tek dil)</td></tr> <!-- Rapor dili (iki sütun birleşik) -->
+                    </tbody>
+                </table> 
+            </div>
+        </section> 
+
+        <section> <!-- 5. bölüm: Puanlama -->
+            <h2>Puanlama</h2> <!-- Bölüm başlığı -->
+            <div class="tablo-kutu"> <!-- Kaydırma kutusu -->
+                <table> <!-- Tablo başlar -->
+                    <caption>Tablo 5 – Puan Ağırlıkları</caption> <!-- Tablonun adı -->
+                    <thead> <!-- Başlık bölümü -->
+                        <tr><th>Değerlendirme</th><th>Analog</th><th>Mikrodenetleyici</th></tr> <!-- Başlık satırı -->
+                    </thead> <!-- thead'in sonu -->
+                    <tbody> <!-- Veri bölümü -->
+                        <tr><td>Ön Tasarım Raporu</td><td>%15</td><td>%10</td></tr> <!-- ÖTR ağırlığı -->
+                        <tr><td>Detay Tasarım Raporu</td><td>%25</td><td>%15</td></tr> <!-- DTR ağırlığı -->
+                        <tr><td>Sunum</td><td>%35</td><td>%5</td></tr> <!-- Sunum ağırlığı -->
+                        <tr><td>Başarım Kriterleri</td><td>%25</td><td>–</td></tr> <!-- Sadece analogda var -->
+                        <tr><td>FPGA Demo</td><td>–</td><td>%10</td></tr> <!-- Sadece mikroda var -->
+                        <tr><td>Tasarım ve Doğrulama</td><td>–</td><td>%40</td></tr> <!-- Sadece mikroda var -->
+                        <tr><td>Çip Akışı</td><td>–</td><td>%20</td></tr> <!-- Sadece mikroda var -->
+                    </tbody> <!-- tbody'nin sonu -->
+                    <tfoot> <!-- tfoot: tablonun alt (toplam) bölümü -->
+                        <tr><td>Toplam</td><td>%100</td><td>%100</td></tr> <!-- Toplam satırı (kalın) -->
+                    </tfoot> 
+                </table> 
+            </div> 
+        </section> 
+
+        <section> <!-- 6. bölüm: Şartname indirme -->
+            <h2>Resmi Şartname</h2> <!-- Bölüm başlığı -->
+            <p>Tüm detaylar resmi şartnamededir.</p> <!-- Açıklama -->
+            <a href="dosyalar/sartname-2026.pdf" target="_blank" class="btn">Şartnameyi Aç (PDF)</a> <!-- target="_blank": yeni sekmede açılır; btn: buton görünümü -->
         </section>
 
-        <section>
-            <h2>2026 Yarışma Takvimi</h2>
-            <div class="tablo-kutu">
-                <table>
-                    <caption>Tablo 2 – Önemli Tarihler</caption>
-                    <thead>
-                        <tr>
-                            <th>Aşama</th>
-                            <th>Tarih</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td>Son Başvuru Tarihi</td><td>28.02.2026</td></tr>
-                        <tr><td>Ön Tasarım Raporu (ÖTR) Son Teslim</td><td>16.03.2026 – 17.00</td></tr>
-                        <tr><td>ÖTR Sonuçları (Ön Eleme)</td><td>12.04.2026</td></tr>
-                        <tr><td>Soru-Cevap Oturumu</td><td>13–17 Nisan 2026</td></tr>
-                        <tr><td>Detay Tasarım Raporu (DTR) Son Teslim</td><td>07.06.2026 – 23.59</td></tr>
-                        <tr><td>Finalist Takımların Açıklanması</td><td>26.06.2026</td></tr>
-                        <tr><td>Soru-Cevap Oturumu</td><td>6–10 Temmuz 2026</td></tr>
-                        <tr><td>Tasarımın Nihai Hale Getirilmesi</td><td>31.07.2026 – 17.00</td></tr>
-                        <tr><td>Final Sunumları ve Demolar</td><td>Ağustos – Eylül 2026</td></tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
+    </main> <!-- main'in sonu -->
 
-        <section>
-            <h2>Katılım Kuralları</h2>
-            <div class="tablo-kutu">
-                <table>
-                    <caption>Tablo 3 – Takım ve Katılım Şartları</caption>
-                    <thead>
-                        <tr>
-                            <th>Konu</th>
-                            <th>Kural</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td>Kimler katılabilir?</td><td>Türkiye'de veya yurt dışında okuyan ön lisans, lisans ve yüksek lisans öğrencileri</td></tr>
-                        <tr><td>Takım büyüklüğü</td><td>Bireysel ya da takım olarak; takım en fazla 5 kişi (danışman hariç)</td></tr>
-                        <tr><td>Yüksek lisans öğrencisi</td><td>Bir takımda en fazla 2 kişi</td></tr>
-                        <tr><td>Danışman</td><td>Zorunlu değil; en fazla 1 danışman. Bir danışman her kategoride tek takıma danışmanlık yapabilir</td></tr>
-                        <tr><td>Birden fazla takım</td><td>Farklı kategorilerdeki takımlarda yer alınabilir, aynı kategoride iki takımda yer alınamaz</td></tr>
-                        <tr><td>Tasarım sayısı</td><td>Her kategoriye yalnızca 1 tasarım ile katılınır</td></tr>
-                        <tr><td>Belgeler</td><td>Onaylı öğrenci belgeleri DTR ile birlikte sunulur</td></tr>
-                        <tr><td>Üye ekleme / çıkarma</td><td>DTR teslim tarihine kadar KYS üzerinden yapılır</td></tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
+    <footer> <!-- Alt bilgi -->
+        <p>&copy; 2026 TEKNOFEST Çip Tasarım Takımı | ÖGE Takımı</p> <!-- Telif yazısı -->
+    </footer> <!-- footer'ın sonu -->
+    
+<!--5 . hafta değişiklik-->
 
-        <section>
-            <h2>Rapor Yazım Kuralları</h2>
-            <div class="tablo-kutu">
-                <table>
-                    <caption>Tablo 4 – ÖTR ve DTR Biçim Kuralları</caption>
-                    <thead>
-                        <tr>
-                            <th>Kriter</th>
-                            <th>Ön Tasarım Raporu (ÖTR)</th>
-                            <th>Detay Tasarım Raporu (DTR)</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td>En fazla sayfa</td><td>9 sayfa</td><td>30 sayfa</td></tr>
-                        <tr><td>Sayfa düzeni</td><td colspan="2">A4, Calibri 11 punto, satır aralığı 1.15, tüm kenarlar 2.5 cm</td></tr>
-                        <tr><td>Dosya</td><td colspan="2">PDF, en fazla 60 MB</td></tr>
-                        <tr><td>Dil</td><td colspan="2">Türkçe veya İngilizce (tüm raporda tek dil)</td></tr>
-                        <tr><td>Kaynak gösterme</td><td colspan="2">IEEE formatı</td></tr>
-                    </tbody>
-                </table>
-            </div>
-            <p class="bilgi-kutu">Sayfa sınırına kapak, resimler, tablolar ve referanslar dahildir. İntihal tespit edilirse takım elenir.</p>
-        </section>
-
-        <section>
-            <h2>Değerlendirme ve Puanlama</h2>
-            <p>Puanlama 100 üzerinden yapılır. İki kategorinin ağırlıkları farklıdır:</p>
-            <div class="tablo-kutu">
-                <table>
-                    <caption>Tablo 5 – Puan Ağırlıkları</caption>
-                    <thead>
-                        <tr>
-                            <th>Değerlendirme</th>
-                            <th>Analog Tasarım</th>
-                            <th>Mikrodenetleyici Tasarım</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td>Ön Tasarım Raporu (ÖTR)</td><td>%15</td><td>%10</td></tr>
-                        <tr><td>Detay Tasarım Raporu (DTR)</td><td>%25</td><td>%15</td></tr>
-                        <tr><td>Sunum</td><td>%35</td><td>%5</td></tr>
-                        <tr><td>Başarım Kriterleri (göz açıklığı, alan, güç)</td><td>%25</td><td>–</td></tr>
-                        <tr><td>FPGA Demo</td><td>–</td><td>%10</td></tr>
-                        <tr><td>Tasarım ve Doğrulama</td><td>–</td><td>%40</td></tr>
-                        <tr><td>Çip Akışı (sentez, P&amp;R, LVS/DRC, GDS)</td><td>–</td><td>%20</td></tr>
-                    </tbody>
-                    <tfoot>
-                        <tr><td>Toplam</td><td>%100</td><td>%100</td></tr>
-                    </tfoot>
-                </table>
-            </div>
-        </section>
-
-        <section style="text-align: center;">
-            <h2>Resmi Yarışma Şartnamesi</h2>
-            <p>Tüm teknik detaylar resmi şartnamede yer almaktadır. Rapor şablonları ve geçmiş yıl raporları için <a href="raporlar.html">Raporlar</a> sayfasına bakabilirsiniz.</p>
-            <div style="margin: 20px 0;">
+    <script src="script.js" defer></script> <!-- 5. HAFTA: JavaScript dosyası -->
+</body> 
+</html>                  target="_blank": PDF yeni sekmede açılır, kullanıcı siteden çıkmaz
+                     class="btn": link buton gibi görünür -->
                 <a href="dosyalar/sartname-2026.pdf" target="_blank" class="btn">Resmi Şartnameyi Aç (PDF)</a>
             </div>
             <p>Takıma katılmak isterseniz: <a href="katil.html">Başvuru Formu</a></p>
