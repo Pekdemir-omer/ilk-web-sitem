@@ -1,82 +1,67 @@
 <!DOCTYPE html>
-<html lang="tr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ekibimiz - TEKNOFEST Çip Tasarım</title>
-    <link rel="stylesheet" href="stil.css">
-</head>
-<body>
+<html lang="tr"> <!-- HTML belgesi başlar; dil Türkçe -->
+<head> <!-- Sayfa bilgileri -->
+    <meta charset="UTF-8"> <!-- Türkçe karakter desteği -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Telefona uyum -->
+    <title>Ekibimiz - TEKNOFEST Çip Tasarım</title> <!-- Sekme başlığı -->
+    <link rel="stylesheet" href="stil.css"> <!-- Ortak CSS dosyası -->
+</head> 
+<body> <!-- Görünen içerik başlar -->
 
-    <header>
-        <h1>TEKNOFEST Çip Tasarım Takımı</h1>
-        <p>Projemizi Geliştiren Ekip Üyeleri</p>
-    </header>
+    <header> <!-- Üst başlık alanı -->
+        <h1>TEKNOFEST Çip Tasarım Takımı</h1> <!-- Ana başlık -->
+        <p>Projemizi Geliştiren Ekip Üyeleri</p> <!-- Alt başlık -->
+    </header> <!-- header'ın sonu -->
+<!-- 5. hafta değişiklik hamburger butonu koyduk-->
+    <nav> <!-- Menü alanı -->
+        <button class="menu-btn" type="button">☰ Menü</button> 
+        <ul id="menu"> <!-- Menü listesi -->
+            <li><a href="index.html">Ana Sayfa</a></li> <!-- Ana sayfa linki -->
+            <li><a href="kurallar.html">Kurallar</a></li> <!-- Kurallar linki -->
+            <li><a href="raporlar.html">Raporlar</a></li> <!-- Raporlar linki -->
+            <li><a href="ekibimiz.html" class="aktif">Ekibimiz</a></li> <!-- Bu sayfa (aktif) -->
+            <li><a href="katil.html">Katıl / Başvuru</a></li> <!-- Başvuru linki -->
+            <li><a href="iletisim.html">İletişim</a></li> <!-- İletişim linki -->
+        </ul> <!-- tüm menülere aynı sistemi koyduk-->
+    </nav> 
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Ana Sayfa</a></li>
-            <li><a href="kurallar.html">Kurallar</a></li>
-            <li><a href="raporlar.html">Raporlar</a></li>
-            <li><a href="ekibimiz.html" class="aktif">Ekibimiz</a></li>
-            <li><a href="katil.html">Katıl / Başvuru</a></li>
-            <li><a href="iletisim.html">İletişim</a></li>
-        </ul>
-    </nav>
+    <main> <!-- Ana içerik -->
+        <h2>Takım Kadromuz</h2> <!-- Bölüm başlığı -->
 
-    <main>
-        <h2>Takım Kadromuz</h2>
-        <p>Çip tasarımı, web arayüzü ve raporlama süreçlerini yürüten ÖGE ekibimiz:</p>
+        <div class="grid-container"> <!-- Üye kartlarını Grid ile yan yana dizer -->
+            <section> <!-- 1. üye kartı -->
+                <h3>Takım Lideri / RTL Tasarımcısı</h3> <!-- Görev unvanı -->
+                <p><strong>Ad Soyad:</strong> Ömer Pekdemir</p> <!-- Üye adı -->
+                <p><strong>Görev:</strong> Mimari tasarım, Verilog kodlama ve simülasyon.</p> <!-- Görev açıklaması -->
+            </section> <!-- 1. kartın sonu -->
 
-        <div class="grid-container">
-            <section>
-                <h3>Takım Lideri / RTL Tasarımcısı</h3>
-                <p><strong>Ad Soyad:</strong> Ömer Pekdemir</p>
-                <p><strong>Görev:</strong> Mimari tasarım, Verilog kodlama ve simülasyon süreçleri.</p>
-            </section>
+            <section> <!-- 2. üye kartı -->
+                <h3>Web ve Arayüz Geliştiricisi</h3> <!-- Görev unvanı -->
+                <p><strong>Ad Soyad:</strong> Gencay Sayar</p> <!-- Üye adı -->
+                <p><strong>Görev:</strong> HTML5, CSS3, responsive tasarım ve site yönetimi.</p> <!-- Görev açıklaması -->
+            </section> <!-- 2. kartın sonu -->
 
-            <section>
-                <h3>Web ve Arayüz Geliştiricisi</h3>
-                <p><strong>Ad Soyad:</strong> Gencay Sayar</p>
-                <p><strong>Görev:</strong> HTML5, CSS3 mimarisi, Responsive tasarım ve site yönetimi.</p>
-            </section>
+            <section> <!-- 3. üye kartı -->
+                <h3>Doğrulama ve Test Sorumlusu</h3> <!-- Görev unvanı -->
+                <p><strong>Ad Soyad:</strong> Muhammed Emin Ergin</p> <!-- Üye adı -->
+                <p><strong>Görev:</strong> Testbench yazımı, dalga formu analizi ve raporlama.</p> <!-- Görev açıklaması -->
+            </section> <!-- 3. kartın sonu -->
+        </div> <!-- grid-container'ın sonu -->
 
-            <section>
-                <h3>Doğrulama ve Test Sorumlusu</h3>
-                <p><strong>Ad Soyad:</strong> Muhammed Emin Ergin</p>
-                <p><strong>Görev:</strong> Testbench yazımı, dalga formu analizi ve raporlama.</p>
-            </section>
-        </div>
+        <section> <!-- Fotoğraf bölümü -->
+            <h2>Çalışmalarımızdan Kareler</h2> <!-- Bölüm başlığı -->
+            <div class="galeri"> <!-- Fotoğrafları Grid ile dizen kutu -->
+                <img src="img/calisma-1.jpg" alt="RTL tasarım çalışması"> <!-- 1. fotoğr herhangi bir fotoğraf koyarken kodda adını değiştireceğim-->
+                <img src="img/calisma-2.jpg" alt="FPGA üzerinde test"> <!-- 2. fotoğraf -->
+                <img src="img/calisma-3.jpg" alt="Rapor planlama toplantısı"> <!-- 3. fotoğraf -->
+            </div> <!-- galeri -->
+        </section> <!-- Fotoğraf bölümünün sonu -->
+    </main> 
 
-        <!-- 4. HAFTA: Çalışma fotoğrafları için galeri.
-             Fotoğrafı değiştirmek için img klasöründeki calisma-1.jpg vb. dosyaların
-             yerine kendi fotoğrafını aynı isimle koyman yeterli. -->
-        <section style="margin-top: 25px;">
-            <h2>Çalışmalarımızdan Kareler</h2>
-            <div class="galeri">
-                <figure>
-                    <img src="img/calisma-1.jpg" alt="Takım üyeleri laboratuvarda Verilog kodu üzerinde çalışırken">
-                    <figcaption>RTL tasarım çalışması</figcaption>
-                </figure>
-                <figure>
-                    <img src="img/calisma-2.jpg" alt="FPGA kartı üzerinde test yapılırken">
-                    <figcaption>FPGA üzerinde test</figcaption>
-                </figure>
-                <figure>
-                    <img src="img/calisma-3.jpg" alt="Takım toplantısında rapor planlaması">
-                    <figcaption>Rapor planlama toplantısı</figcaption>
-                </figure>
-            </div>
-        </section>
+    <footer> <!-- Alt bilgi -->
+        <p>&copy; 2026 TEKNOFEST Çip Tasarım Takımı | ÖGE Takımı</p> <!-- Telif yazısı -->
+    </footer> <!-- footer'ın sonu -->
 
-        <div style="margin-top: 30px; text-align: center;">
-            <a href="katil.html" class="btn">Takıma Katıl</a>
-        </div>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 TEKNOFEST Çip Tasarım Takımı</p>
-    </footer>
-
-</body>
-</html>
+    <script src="script.js" defer></script> <!-- 5. HAFTA: JavaScript dosyası -->
+</body> 
+</html> 
