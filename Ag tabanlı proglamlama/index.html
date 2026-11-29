@@ -1,56 +1,75 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<link rel="stylesheet" href="css/stil.css">
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Teknofest çip tasarım yarışması</title>
-</head>
-<body>
+<html lang="tr"> <!-- HTML belgesi başlar; sayfa dili Türkçe -->
+<head> <!-- Sayfa bilgileri (ekranda görünmez) -->
+    <meta charset="UTF-8"> <!-- Türkçe karakterler (ç, ş, ğ) düzgün görünsün -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Telefonda sayfa ekran genişliğine uysun -->
+    <title>Teknofest Çip Tasarım Yarışması</title> <!-- Tarayıcı sekmesindeki başlık -->
+    <link rel="stylesheet" href="stil.css"> <!-- Ortak CSS dosyasını bağlar -->
+</head> 
+<body> 
 
-<header style="text-align: center;">
-     <img src="logo.jpg" alt="teknofest logo" width="200">
-     <h1>TEKNOFEST ÇİP TASARIMYARIŞMASI</h1>
-     <!--burada sitenin arama yaparken üstteki adını değiştirdim-->
-</header>
+    <header> <!-- Üst başlık alanı (mavi kutu) -->
+        <img src="logo.jpg" alt="TEKNOFEST logosu" width="200"> <!-- Logo resmi; alt: resim yüklenmezse görünen yazı; genişlik 200px -->
+        <h1>TEKNOFEST ÇİP TASARIM YARIŞMASI</h1> <!-- Sayfanın ana başlığı -->
+    </header> 
+<!--5 . hafta değişiklik-->
 
-<!--direk alt menüye geçmemeden önce 1 kısa sade bir menü oluşturdum -->
- <nav>
-<ul>
-<li><a href="kurallar.html">Kurallar</a></li>
- <li><a href="raporlar.html">Raporlar</a></li>
- <li><a href="ekibimiz.html">Ekibimiz</a></li>
- <li><a href="katil.html">Katıl / Başvuru</a></li>
-</ul>
-</nav>
-<!-- Burada üstteki menünün biraz daha detaylı kısmını koydum ilk defa
-  siteye girenler için ekstra bir sorun veya şikayet olursa bana mail 
-  atmaları için mail adresi bıraktım-->
-    <div class="grid-container">
-        <section>
-            <h2>Yarışma Kuralları</h2>
-            <a href="kurallar.html">Yarışma Şartnamesi</a>
+    <nav> <!-- Menü alanı -->
+        <button class="menu-btn" type="button">☰ Menü</button> <!-- 5. HAFTA: Hamburger butonu, sadece telefonda görünür -->
+        <ul id="menu"> <!-- Menü listesi; JS bu listeyi id="menu" ile bulur -->
+            <li><a href="index.html" class="aktif">Ana Sayfa</a></li> <!-- Ana sayfa linki; aktif = bu sayfadayız, kırmızı görünür -->
+            <li><a href="kurallar.html">Kurallar</a></li> <!-- Kurallar sayfası linki -->
+            <li><a href="raporlar.html">Raporlar</a></li> <!-- Raporlar sayfası linki -->
+            <li><a href="ekibimiz.html">Ekibimiz</a></li> <!-- Ekibimiz sayfası linki -->
+            <li><a href="katil.html">Katıl / Başvuru</a></li> <!-- Başvuru formu linki -->
+            <li><a href="iletisim.html">İletişim</a></li> <!-- İletişim sayfası linki -->
+        </ul> 
+    </nav>
+    <!--5 . hafta değişiklik duyru bandı koyduk-->
+
+
+    <div id="duyuru" class="duyuru"> <!-- 5. HAFTA: Duyuru bandı; JS bunu id="duyuru" ile bulup siler -->
+        <p><strong>Duyuru:</strong> Takımımıza yeni üye alımı devam ediyor. <a href="katil.html">Başvuru formuna git →</a></p> <!-- Duyuru yazısı ve başvuru linki -->
+        <button id="duyuru-kapat" type="button">×</button> <!-- Kapat butonu; tıklanınca JS duyuruyu siler -->
+    </div> 
+
+    <div class="grid-container"> <!-- 2. HAFTA: Kartları Grid ile yan yana dizen kutu -->
+        <section> <!-- 1. kart -->
+            <h2>Yarışma Kuralları</h2> <!-- Kart başlığı -->
+            <p>2026 takvimi, katılım şartları ve puanlama tabloları.</p> <!-- Kısa açıklama -->
+            <a href="kurallar.html">Kuralları İncele</a> <!-- Kurallar sayfasına link -->
+        </section> 
+
+        <section> <!-- 2. kart -->
+            <h2>Şartname, Şablonlar ve Raporlar</h2> <!-- Kart başlığı -->
+            <p>Resmi şartname, ÖTR/DTR şablonları ve 2022 örnek raporları.</p> <!-- Kısa açıklama -->
+            <a href="raporlar.html">Belgelere Git</a> <!-- Raporlar sayfasına link -->
         </section>
 
-        <section>
-            <h2>Daha Önceki Raporlar</h2>
-            <a href="raporlar.html">Örnek Raporlar</a>
-        </section>
+        <section> <!-- 3. kart -->
+            <h2>Ekip Olarak Ne Yapıyoruz</h2> <!-- Kart başlığı -->
+            <p>Takım üyelerimiz, görev dağılımı ve çalışma fotoğraflarımız.</p> <!-- Kısa açıklama -->
+            <a href="ekibimiz.html">Detayları İncele</a> <!-- Ekibimiz sayfasına link -->
+        </section> 
 
-        <section>
-            <h2>Ekip Olarak Ne yapıyoruz</h2>
-            <a href="ekibimiz.html">Detayları İncele</a>
-        </section>
+        <section> <!-- 4. kart -->
+            <h2>Ekibimize Katılmak İster misiniz?</h2> <!-- Kart başlığı -->
+            <p>Başvuru formunu doldurun, size dönüş yapalım.</p> <!-- Kısa açıklama -->
+            <a href="katil.html">Başvuru Formu</a> <!-- Başvuru sayfasına link -->
+        </section> 
 
-        <section>
-            <h2>Ekibimize Katılmak İster misiniz ?</h2>
-            <a href="katil.html">Başvuru Formu</a>
-        </section>
+        <section> <!-- 5. kart -->
+            <h2>İstek, Şikayet ve İletişim</h2> <!-- Kart başlığı -->
+            <p>e-posta: <a href="mailto:pekdemirm030@gmail.com">pekdemirm030@gmail.com</a></p> <!-- mailto: tıklanınca e-posta uygulaması açılır -->
+            <a href="iletisim.html">İletişim Formu</a> <!-- İletişim sayfasına link -->
+        </section> <!-- 5. kartın sonu -->
+    </div> <!-- grid-container'ın sonu -->
 
-        <section>
-            <h2>Şikayet ve İletişim</h2>
-            <p>e-posta: <a href="mailto:pekdemirm030@gmail.com">pekdemirm030@gmail.com</a></p>
-        </section>
-    </div>
-</body>
-</html>
+    <footer> <!-- Alt bilgi alanı -->
+        <p>&copy; 2026 TEKNOFEST Çip Tasarım Takımı | ÖGE Takımı</p> <!-- &copy; = © işareti -->
+    </footer> <!-- footer'ın sonu -->
+<!--5 . hafta değişiklik-->
+
+    <script src="script.js" defer></script> <!-- 5. HAFTA: JavaScript dosyası; defer = HTML yüklendikten sonra çalışır -->
+</body> 
+</html> 
