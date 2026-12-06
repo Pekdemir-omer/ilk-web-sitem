@@ -1,311 +1,300 @@
-/* ========== 1. HAFTA: Renk Paleti ve Temel Ayarlar ========== */
-:root {                                    /* Sayfanın kök öğesi; buradaki değişkenler her yerde kullanılabilir */
-    --ana-renk: #0f4c81;                   /* TEKNOFEST mavisi (başlık, buton, tablo başlığı) */
-    --koyu-mavi: #0b3962;                  /* Koyu mavi (menü arka planı ve hover) */
-    --vurgu-rengi: #e74c3c;                /* Kırmızı (linkler, aktif menü, hatalı alan) */
-    --basari-rengi: #27ae60;               /* Yeşil (doğru doldurulan alan, başarı uyarısı) */
-    --arkaplan: #f4f6f9;                   /* Sayfanın açık gri arka planı */
-    --kutu-bg: #ffffff;                    /* Bölümlerin beyaz arka planı */
-    --metin-rengi: #333333;                /* Yazı rengi (koyu gri) */
-}                                          /* :root kuralının sonu */
+:root {                                   /* Sayfa genelinde kullanılan renk değişkenleri */
+    --ana-renk: #0f4c81;
+    --koyu-mavi: #0b3962;
+    --vurgu-rengi: #e74c3c;
+    --basari-rengi: #27ae60;
+    --arkaplan: #f4f6f9;
+    --kutu-bg: #ffffff;
+    --metin-rengi: #333333;
+}
 
-body {                                     /* Sayfanın tamamı */
-    font-family: Arial, sans-serif;        /* Yazı tipi Arial; yoksa tırnaksız bir yazı tipi */
-    background-color: var(--arkaplan);     /* Arka plan rengi (açık gri) */
-    color: var(--metin-rengi);             /* Yazı rengi */
-    margin: 0;                             /* Tarayıcının varsayılan dış boşluğunu sıfırlar */
-    padding: 20px;                         /* Sayfa kenarlarından 20px iç boşluk */
-}                                          /* body kuralının sonu */
+body {                                    /* Sayfanın genel yazı tipi, arka planı ve boşlukları */
+    font-family: Arial, sans-serif;
+    background-color: var(--arkaplan);
+    color: var(--metin-rengi);
+    margin: 0;
+    padding: 20px;
+}
 
-header {                                   /* Sayfanın üst başlık alanı */
-    text-align: center;                    /* Yazıyı ortalar */
-    background-color: var(--ana-renk);     /* Arka planı mavi yapar */
-    color: white;                          /* Yazıyı beyaz yapar */
-    padding: 20px;                         /* İç boşluk 20px */
-    border-radius: 8px;                    /* Köşeleri 8px yuvarlatır */
-}                                          /* header kuralının sonu */
+header {                                  /* Üst başlık alanı: ortalı, mavi zeminli kutu */
+    text-align: center;
+    background-color: var(--ana-renk);
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
 
-header h1 {                                /* Başlık alanındaki büyük başlık */
-    margin: 10px 0 0 0;                    /* Sadece üstte 10px boşluk (üst-sağ-alt-sol) */
-}                                          /* header h1 kuralının sonu */
+header h1 {                               /* Başlık içindeki h1'in dış boşluğu */
+    margin: 10px 0 0 0;
+}
 
-section {                                  /* Her bilgi kutusu */
-    background-color: var(--kutu-bg);      /* Beyaz arka plan */
-    margin: 15px 0;                        /* Üst ve altta 15px dış boşluk */
-    padding: 15px;                         /* İç boşluk 15px */
-    border-radius: 8px;                    /* Yuvarlak köşe */
-    box-shadow: 0 2px 5px rgba(0,0,0,0.05);/* Hafif gölge (x, y, bulanıklık, renk) */
-}                                          /* section kuralının sonu */
+section {                                 /* Bölüm kutuları: beyaz zemin, yuvarlak köşe, hafif gölge */
+    background-color: var(--kutu-bg);
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
 
-a {                                        /* Tüm linkler */
-    color: var(--vurgu-rengi);             /* Link rengi kırmızı */
-    text-decoration: none;                 /* Alt çizgiyi kaldırır */
-    font-weight: bold;                     /* Kalın yazı */
-}                                          /* a kuralının sonu */
+a {                                       /* Bağlantılar: kırmızı, kalın, alt çizgisiz */
+    color: var(--vurgu-rengi);
+    text-decoration: none;
+    font-weight: bold;
+}
 
-a:hover {                                  /* Fare linkin üstüne gelince */
-    text-decoration: underline;            /* Altı çizilir */
-}                                          /* a:hover kuralının sonu */
+a:hover {                                 /* Bağlantının üzerine gelince alt çizgi */
+    text-decoration: underline;
+}
 
-footer p {                                 /* Alt bilgideki yazı */
-    text-align: center;                    /* Ortalar */
-    margin-top: 25px;                      /* Üstte 25px boşluk */
-    color: #666;                           /* Gri renk */
-    font-size: 0.9rem;                     /* Normalden biraz küçük yazı */
-}                                          /* footer p kuralının sonu */
+footer p {                                /* Alt bilgi yazısı: ortalı, gri, küçük */
+    text-align: center;
+    margin-top: 25px;
+    color: #666;
+    font-size: 0.9rem;
+}
 
+input, select, textarea {                 /* Form alanları: tam genişlik, çerçeve, boşluk */
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 1rem;
+}
 
-/* ========== 1. HAFTA: Form Elemanları ve Butonlar ========== */
-input, select, textarea {                  /* Yazı kutuları, açılır liste ve çok satırlı alan */
-    width: 100%;                           /* Kutunun tüm genişliğini kaplar */
-    padding: 10px;                         /* İç boşluk */
-    margin-top: 5px;                       /* Etiketle arasında 5px boşluk */
-    margin-bottom: 15px;                   /* Sonraki alanla arasında 15px boşluk */
-    border: 1px solid #ccc;                /* İnce gri çerçeve */
-    border-radius: 4px;                    /* Hafif yuvarlak köşe */
-    box-sizing: border-box;                /* padding ve çerçeve genişliğe dahil olur, kutu taşmaz */
-    font-family: inherit;                  /* Sayfanın yazı tipini kullanır */
-    font-size: 1rem;                       /* Yazı boyutu 16px */
-}                                          /* input/select/textarea kuralının sonu */
+button {                                  /* Butonlar: mavi zemin, beyaz kalın yazı */
+    background-color: var(--ana-renk);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+}
 
-button {                                   /* Tüm butonlar */
-    background-color: var(--ana-renk);     /* Mavi arka plan */
-    color: white;                          /* Beyaz yazı */
-    padding: 10px 20px;                    /* Üst-alt 10px, sağ-sol 20px iç boşluk */
-    border: none;                          /* Çerçeve yok */
-    border-radius: 4px;                    /* Yuvarlak köşe */
-    cursor: pointer;                       /* Fare el işaretine döner */
-    font-size: 1rem;                       /* Yazı boyutu */
-    font-weight: bold;                     /* Kalın yazı */
-}                                          /* button kuralının sonu */
+button:hover {                            /* Butonun üzerine gelince rengi koyulaşır */
+    background-color: var(--koyu-mavi);
+}
 
-button:hover {                             /* Fare butonun üstüne gelince */
-    background-color: var(--koyu-mavi);    /* Renk koyulaşır */
-}                                          /* button:hover kuralının sonu */
+.btn {                                    /* Buton gibi görünen bağlantı */
+    display: inline-block;
+    background-color: var(--ana-renk);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
 
-.btn {                                     /* Buton gibi görünen link sınıfı */
-    display: inline-block;                 /* Link kutu gibi davranır */
-    background-color: var(--ana-renk);     /* Mavi arka plan */
-    color: white;                          /* Beyaz yazı */
-    padding: 10px 20px;                    /* İç boşluk */
-    border-radius: 5px;                    /* Yuvarlak köşe */
-    text-decoration: none;                 /* Alt çizgi yok */
-    font-weight: bold;                     /* Kalın yazı */
-}                                          /* .btn kuralının sonu */
+.btn:hover {                              /* Buton görünümlü bağlantı üzerine gelince koyulaşır */
+    background-color: var(--koyu-mavi);
+    text-decoration: none;
+}
 
-.btn:hover {                               /* Fare üstüne gelince */
-    background-color: var(--koyu-mavi);    /* Koyulaşır */
-    text-decoration: none;                 /* Alt çizgi çıkmasın */
-}                                          /* .btn:hover kuralının sonu */
+nav {                                     /* Menü kutusu: koyu mavi zemin */
+    background-color: var(--koyu-mavi);
+    padding: 15px 25px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
 
+nav ul {                                  /* Menü öğelerini flex ile yan yana dizer, madde işaretlerini kaldırır */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
 
-/* ========== 2. HAFTA: Flexbox Menü ========== */
-nav {                                      /* Menü kutusu */
-    background-color: var(--koyu-mavi);    /* Koyu mavi arka plan */
-    padding: 15px 25px;                    /* İç boşluk */
-    border-radius: 8px;                    /* Yuvarlak köşe */
-    margin: 20px 0;                        /* Üst ve altta 20px boşluk */
-}                                          /* nav kuralının sonu */
+nav ul li a {                             /* Menü bağlantıları: beyaz yazı, geniş tıklama alanı */
+    color: white;
+    padding: 10px 18px;
+    border-radius: 4px;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
 
-nav ul {                                   /* Menüdeki liste */
-    list-style: none;                      /* Liste noktalarını kaldırır */
-    padding: 0;                            /* Varsayılan iç boşluğu siler */
-    margin: 0;                             /* Varsayılan dış boşluğu siler */
-    display: flex;                         /* Öğeleri yan yana dizer (Flexbox) */
-    justify-content: space-around;         /* Öğeler arasına eşit boşluk koyar */
-    align-items: center;                   /* Öğeleri dikeyde ortalar */
-    flex-wrap: wrap;                       /* Sığmazsa alt satıra geçer */
-    gap: 10px;                             /* Öğeler arası 10px boşluk */
-}                                          /* nav ul kuralının sonu */
+nav ul li a:hover,
+nav ul li a.aktif {                       /* Üzerine gelinen veya aktif menü öğesini vurgular */
+    background-color: var(--vurgu-rengi);
+    text-decoration: none;
+}
 
-nav ul li a {                              /* Menüdeki linkler */
-    color: white;                          /* Beyaz yazı */
-    padding: 10px 18px;                    /* Tıklanabilir alanı büyütür */
-    border-radius: 4px;                    /* Yuvarlak köşe */
-    display: inline-block;                 /* padding düzgün uygulansın */
-    transition: background-color 0.3s;     /* Renk değişimi 0.3 saniyede yumuşak olur */
-}                                          /* nav ul li a kuralının sonu */
+.grid-container {                         /* Kutuları duyarlı ızgara (grid) düzeninde dizer */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
 
-nav ul li a:hover,                         /* Fare menü linkinin üstüne gelince VE... */
-nav ul li a.aktif {                        /* ...bulunduğumuz sayfanın linki (class="aktif") */
-    background-color: var(--vurgu-rengi);  /* Kırmızı arka plan */
-    text-decoration: none;                 /* Alt çizgi olmasın */
-}                                          /* hover/aktif kuralının sonu */
+.grid-container section {                 /* Izgaradaki kutuların boşluğu ve hareket geçişi */
+    margin: 0;
+    transition: transform 0.3s;
+}
 
+.grid-container section:hover {           /* Üzerine gelince kutu hafifçe yukarı kalkar */
+    transform: translateY(-5px);
+}
 
-/* ========== 2. HAFTA: CSS Grid Kart Düzeni ========== */
-.grid-container {                          /* Kartları dizen kutu */
-    display: grid;                         /* Grid sistemini başlatır */
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Kart en az 280px; sığdığı kadar yan yana */
-    gap: 20px;                             /* Kartlar arası 20px boşluk */
-    margin-top: 20px;                      /* Üstte 20px boşluk */
-}                                          /* .grid-container kuralının sonu */
+table {                                   /* Tablo: tam genişlik, birleşik kenarlıklar */
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: var(--kutu-bg);
+}
 
-.grid-container section {                  /* Grid içindeki her kart */
-    margin: 0;                             /* Kendi boşluğunu sıfırlar, gap kullanılıyor */
-    transition: transform 0.3s;            /* Hareket 0.3 saniyede yumuşak olur */
-}                                          /* kart kuralının sonu */
+th, td {                                  /* Tablo hücreleri: boşluk, sola hizalı, alt çizgi */
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
 
-.grid-container section:hover {            /* Fare kartın üstüne gelince */
-    transform: translateY(-5px);           /* Kart 5px yukarı kalkar */
-}                                          /* kart hover kuralının sonu */
+th {                                      /* Tablo başlık hücreleri: mavi zemin, beyaz yazı */
+    background-color: var(--ana-renk);
+    color: white;
+}
 
+tr:hover {                                /* Üzerine gelinen satırı açık renkle vurgular */
+    background-color: #f1f5f9;
+}
 
-/* ========== 2. HAFTA: Tablo Stilleri ========== */
-table {                                    /* Tüm tablolar */
-    width: 100%;                           /* Tam genişlik */
-    border-collapse: collapse;             /* Hücre çizgileri tek çizgi olur */
-    margin: 20px 0;                        /* Üst ve altta 20px boşluk */
-    background-color: var(--kutu-bg);      /* Beyaz arka plan */
-}                                          /* table kuralının sonu */
+caption {                                 /* Tablo başlığı (caption) stili */
+    text-align: left;
+    font-weight: bold;
+    padding: 8px 0;
+    color: var(--ana-renk);
+}
 
-th, td {                                   /* Başlık ve veri hücreleri */
-    padding: 12px 15px;                    /* Hücre iç boşluğu */
-    text-align: left;                      /* Yazı sola yaslı */
-    border-bottom: 1px solid #ddd;         /* Her satırın altında ince çizgi */
-}                                          /* th, td kuralının sonu */
+tfoot td {                                /* Tablo alt satırı: kalın, açık zemin */
+    font-weight: bold;
+    background-color: #eef3f8;
+}
 
-th {                                       /* Başlık hücreleri */
-    background-color: var(--ana-renk);     /* Mavi arka plan */
-    color: white;                          /* Beyaz yazı */
-}                                          /* th kuralının sonu */
+.tablo-kutu {                             /* Tablo taşarsa yatay kaydırma çubuğu açar */
+    overflow-x: auto;
+}
 
-tr:hover {                                 /* Fare satırın üstüne gelince */
-    background-color: #f1f5f9;             /* Satır hafif renklenir */
-}                                          /* tr:hover kuralının sonu */
+label {                                   /* Form etiketleri: kalın, ayrı satırda */
+    font-weight: bold;
+    display: block;
+}
 
+fieldset {                                /* Form grubu çerçevesi */
+    border: 1px solid #dde3ea;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
 
-/* ========== 4. HAFTA: Şartname Tabloları için Ekler ========== */
-caption {                                  /* Tablonun adı (ör. "Tablo 2 – Önemli Tarihler") */
-    text-align: left;                      /* Sola yaslı */
-    font-weight: bold;                     /* Kalın */
-    padding: 8px 0;                        /* Üst ve altta 8px boşluk */
-    color: var(--ana-renk);                /* Mavi yazı */
-}                                          /* caption kuralının sonu */
+legend {                                  /* Form grubu başlığı: kalın, mavi */
+    font-weight: bold;
+    color: var(--ana-renk);
+}
 
-tfoot td {                                 /* Tablonun alt satırı (Toplam) */
-    font-weight: bold;                     /* Kalın yazı */
-    background-color: #eef3f8;             /* Açık mavi arka plan */
-}                                          /* tfoot td kuralının sonu */
+.zorunlu {                                /* Zorunlu alan işareti (*) kırmızı */
+    color: var(--vurgu-rengi);
+}
 
-.tablo-kutu {                              /* Tabloyu saran kutu */
-    overflow-x: auto;                      /* Telefonda tablo taşarsa yana kaydırılır */
-}                                          /* .tablo-kutu kuralının sonu */
+input[type="checkbox"],
+input[type="radio"] {                     /* Onay kutusu ve radyo butonlarını küçük tutar */
+    width: auto;
+    margin: 0 6px 0 0;
+}
 
+.secenekler label {                       /* Seçenek etiketlerini yan yana dizer */
+    font-weight: normal;
+    display: inline-block;
+    margin: 5px 20px 15px 0;
+}
 
-/* ========== 4. HAFTA: Başvuru Formu (HTML5 doğrulama) ========== */
-label {                                    /* Alan adları */
-    font-weight: bold;                     /* Kalın */
-    display: block;                        /* Kendi satırında durur */
-}                                          /* label kuralının sonu */
+input:user-invalid,
+select:user-invalid,
+textarea:user-invalid {                   /* Geçersiz girilen alanlara kırmızı çerçeve */
+    border: 2px solid var(--vurgu-rengi);
+}
 
-fieldset {                                 /* Form alan grubu (Kişisel Bilgiler vb.) */
-    border: 1px solid #dde3ea;             /* İnce çerçeve */
-    border-radius: 8px;                    /* Yuvarlak köşe */
-    margin-bottom: 20px;                   /* Gruplar arası 20px boşluk */
-}                                          /* fieldset kuralının sonu */
+input:user-valid,
+select:user-valid,
+textarea:user-valid {                     /* Geçerli girilen alanlara yeşil çerçeve */
+    border: 2px solid var(--basari-rengi);
+}
 
-legend {                                   /* Grubun başlığı */
-    font-weight: bold;                     /* Kalın */
-    color: var(--ana-renk);                /* Mavi */
-}                                          /* legend kuralının sonu */
+.galeri {                                 /* Galeri görsellerini duyarlı ızgarada dizer */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
 
-.zorunlu {                                 /* Zorunlu alanların yanındaki * */
-    color: var(--vurgu-rengi);             /* Kırmızı */
-}                                          /* .zorunlu kuralının sonu */
+.galeri img {                             /* Galeri görselleri: tam genişlik, yuvarlak köşe */
+    width: 100%;
+    border-radius: 8px;
+}
 
-input[type="checkbox"],                    /* Onay kutuları ve... */
-input[type="radio"] {                      /* ...seçim yuvarlakları */
-    width: auto;                           /* width:100% kuralını iptal eder, normal boyut */
-    margin: 0 6px 0 0;                     /* Sadece sağda 6px boşluk */
-}                                          /* checkbox/radio kuralının sonu */
+.menu-btn {                               /* Mobil menü butonu: masaüstünde gizli */
+    display: none;
+    width: 100%;
+}
 
-.secenekler label {                        /* Radio/checkbox seçeneklerinin yazısı */
-    font-weight: normal;                   /* Kalın olmasın */
-    display: inline-block;                 /* Seçenekler yan yana dizilsin */
-    margin: 5px 20px 15px 0;               /* Seçenekler arası boşluk */
-}                                          /* .secenekler label kuralının sonu */
+.uyari {                                  /* Sağ altta sabit duran uyarı kutusu */
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+}
 
-input:user-invalid,                        /* Kullanıcı dokunduktan sonra hatalı kalan alan... */
-select:user-invalid,                       /* ...açılır liste... */
-textarea:user-invalid {                    /* ...ve çok satırlı alan */
-    border: 2px solid var(--vurgu-rengi);  /* Kırmızı çerçeve */
-}                                          /* hatalı alan kuralının sonu */
+.uyari-basari { background-color: var(--basari-rengi); }   /* Başarı uyarısı: yeşil */
+.uyari-hata   { background-color: var(--vurgu-rengi); }    /* Hata uyarısı: kırmızı */
+.uyari-bilgi  { background-color: var(--ana-renk); }       /* Bilgi uyarısı: mavi */
 
-input:user-valid,                          /* Kullanıcının doğru doldurduğu alan... */
-select:user-valid,                         /* ...açılır liste... */
-textarea:user-valid {                      /* ...ve çok satırlı alan */
-    border: 2px solid var(--basari-rengi); /* Yeşil çerçeve */
-}                                          /* doğru alan kuralının sonu */
+.duyuru {                                 /* Duyuru kutusu: turuncu sol şerit, açık zemin */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff4e5;
+    border-left: 5px solid #f39c12;
+    padding: 5px 15px;
+    border-radius: 6px;
+}
 
+#duyuru-kapat {                           /* Duyuruyu kapatma (×) butonu */
+    background: none;
+    color: #999;
+    font-size: 1.5rem;
+}
+td button {                               /* 6. HAFTA: Yönetim tablosundaki küçük butonlar */
+    padding: 5px 10px;
+    font-size: 0.85rem;
+    margin: 2px;
+}
 
-/* ========== 4. HAFTA: Fotoğraf Alanı (ekibimiz.html) ========== */
-.galeri {                                  /* Fotoğrafları dizen kutu */
-    display: grid;                         /* Grid sistemi */
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Fotoğraf en az 220px, sığdığı kadar yan yana */
-    gap: 15px;                             /* Fotoğraflar arası boşluk */
-}                                          /* .galeri kuralının sonu */
+.sil-btn {                                /* 6. HAFTA: Sil butonu kırmızı */
+    background-color: var(--vurgu-rengi);
+}
+@media (max-width: 600px) {               /* 600px ve altı (mobil) ekranlar için kurallar */
+    body {                                /* Mobilde sayfa boşluğunu azaltır */
+        padding: 10px;
+    }
 
-.galeri img {                              /* Galerideki fotoğraflar */
-    width: 100%;                           /* Kutuyu tam kaplar */
-    border-radius: 8px;                    /* Yuvarlak köşe */
-}                                          /* .galeri img kuralının sonu */
+    .menu-btn {                           /* Mobilde menü butonunu gösterir */
+        display: block;
+    }
 
+    nav ul {                              /* Mobilde menüyü gizler, alt alta dizilecek şekilde hazırlar */
+        display: none;
+        flex-direction: column;
+        margin-top: 10px;
+    }
 
-/* ========== 5. HAFTA: JavaScript ile Çalışan Öğeler ========== */
-.menu-btn {                                /* Hamburger menü butonu  */
-    display: none;                         /* Bilgisayarda gizli */
-    width: 100%;                           /* Telefonda tüm satırı kaplar */
-}                                          
-
-.uyari {                                   /* JS'in oluşturduğu uyarı kutusu */
-    position: fixed;                       /* Sayfa kaysa da ekranda sabit kalır */
-    right: 20px;                           /* Sağdan 20px */
-    bottom: 20px;                          /* Alttan 20px */
-    color: white;                         
-    padding: 12px 18px;                    /* İç boşluk */
-    border-radius: 6px;                    /* Yuvarlak köşe */
-    font-weight: bold;                     
-}                                         
-
-.uyari-basari { background-color: var(--basari-rengi); } /* Başarı uyarısı yeşil */
-.uyari-hata   { background-color: var(--vurgu-rengi); }  /* Hata uyarısı kırmızı */
-.uyari-bilgi  { background-color: var(--ana-renk); }     /* Bilgi uyarısı mavi */
-
-.duyuru {                                 
-    display: flex;                         /* Yazı ve × butonu yan yana */
-    justify-content: space-between;        
-    align-items: center;                   /* Dikeyde ortalar */
-    background-color: #fff4e5;             /* Açık turuncu arka plan */
-    border-left: 5px solid #f39c12;        /* Solda turuncu şerit */
-    padding: 5px 15px;                     /* İç boşluk */
-    border-radius: 6px;                    /* Yuvarlak köşe */
-}                                          
-
-#duyuru-kapat {                            /* Duyurunun × butonu */
-    background: none;                      /* Buton arka planını kaldırır */
-    color: #999;                           /* Gri × işareti */
-    font-size: 1.5rem;                     /* Büyük × */
-}                                          /* #duyuru-kapat kuralının sonu */
-
-
-/* ========== 2. HAFTA: Mobil Uyum (+ 5. HAFTA hamburger) ========== */
-@media (max-width: 600px) {                /* Ekran 600px veya daha darsa (telefon) aşağıdakiler geçerli */
-    body {                                 /* Sayfa */
-        padding: 10px;                     /* Kenar boşluğu küçülür */
-    }                                      
-
-    .menu-btn {                            /* 5. HAFTA: Hamburger butonu */
-        display: block;                    /* Telefonda görünür olur */
-    }                                      
-
-    nav ul {                               /* Menü listesi */
-        display: none;                     /* 5. HAFTA: Telefonda başta kapalı */
-        flex-direction: column;            /* Açılınca öğeler alt alta dizilir */
-        margin-top: 10px;                  /* Butonla arasında boşluk */
-    }                                      
-
-    nav ul.acik {                          /* 5. HAFTA: JS "acik" sınıfını ekleyince */
-        display: flex;                     /* Menü görünür olur */
-    }                                      
-}                                          
+    nav ul.acik {                         /* Menü açıldığında listeyi gösterir */
+        display: flex;
+    }
+}
