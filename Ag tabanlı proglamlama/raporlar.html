@@ -37,12 +37,14 @@
                         <tr><th>Şablon</th><th>Kategori</th><th>İndir</th></tr> <!-- Başlık satırı -->
                     </thead> <!-- thead'in sonu -->
                     <tbody> <!-- Veri bölümü; download: dosya açılmadan direkt indirilir -->
-                        <tr><td>Ön Tasarım Raporu (ÖTR)</td><td>Analog</td><td><a href="dosyalar/otr-sablonu-analog-2026.docx" download class="btn">İndir</a></td></tr> <!-- ÖTR analog şablonu -->
-                        <tr><td>Ön Tasarım Raporu (ÖTR)</td><td>Mikrodenetleyici</td><td><a href="dosyalar/otr-sablonu-mikrodenetleyici-2026.docx" download class="btn">İndir</a></td></tr> <!-- ÖTR mikro şablonu -->
-                        <tr><td>Detay Tasarım Raporu (DTR)</td><td>Analog</td><td><a href="dosyalar/dtr-sablonu-analog-2026.docx" download class="btn">İndir</a></td></tr> <!-- DTR analog şablonu -->
-                        <tr><td>Detay Tasarım Raporu (DTR)</td><td>Mikrodenetleyici</td><td><a href="dosyalar/dtr-sablonu-mikrodenetleyici-2026.docx" download class="btn">İndir</a></td></tr> <!-- DTR mikro şablonu -->
-                        <tr><td>Sunum Taslağı</td><td>Analog</td><td><a href="dosyalar/sunum-taslagi-analog-2026.pptx" download class="btn">İndir</a></td></tr> <!-- Analog sunum taslağı -->
-                        <tr><td>Sunum Taslağı</td><td>Mikrodenetleyici</td><td><a href="dosyalar/sunum-taslagi-mikrodenetleyici-2026.pptx" download class="btn">İndir</a></td></tr> <!-- Mikro sunum taslağı -->
+                    <tbody>
+                        <tr data-kategori="analog"><td>Ön Tasarım Raporu (ÖTR)</td><td>Analog</td><td><a href="dosyalar/otr-sablonu-analog-2026.docx" download class="btn">İndir</a></td></tr>
+                        <tr data-kategori="mikro"><td>Ön Tasarım Raporu (ÖTR)</td><td>Mikrodenetleyici</td><td><a href="dosyalar/otr-sablonu-mikrodenetleyici-2026.docx" download class="btn">İndir</a></td></tr>
+                        <tr data-kategori="analog"><td>Detay Tasarım Raporu (DTR)</td><td>Analog</td><td><a href="dosyalar/dtr-sablonu-analog-2026.docx" download class="btn">İndir</a></td></tr>
+                        <tr data-kategori="mikro"><td>Detay Tasarım Raporu (DTR)</td><td>Mikrodenetleyici</td><td><a href="dosyalar/dtr-sablonu-mikrodenetleyici-2026.docx" download class="btn">İndir</a></td></tr>
+                        <tr data-kategori="analog"><td>Sunum Taslağı</td><td>Analog</td><td><a href="dosyalar/sunum-taslagi-analog-2026.pptx" download class="btn">İndir</a></td></tr>
+                        <tr data-kategori="mikro"><td>Sunum Taslağı</td><td>Mikrodenetleyici</td><td><a href="dosyalar/sunum-taslagi-mikrodenetleyici-2026.pptx" download class="btn">İndir</a></td></tr>
+                    </tbody>
                     </tbody> 
                 </table> 
             </div>
@@ -56,10 +58,12 @@
                         <tr><th>Takım</th><th>Proje</th><th>İncele</th></tr> <!-- Başlık satırı -->
                     </thead> <!-- thead'in sonu -->
                     <tbody> <!-- Veri bölümü; target="_blank": PDF yeni sekmede açılır -->
-                        <tr><td>CHIPWARE</td><td>Anti Noise</td><td><a href="dosyalar/2022-analog-chipware.pdf" target="_blank" class="btn">PDF Aç</a></td></tr> <!-- CHIPWARE raporu -->
-                        <tr><td>İTÜ VLSI</td><td>LTE için aktif süzgeç</td><td><a href="dosyalar/2022-analog-itu-vlsi.pdf" target="_blank" class="btn">PDF Aç</a></td></tr> <!-- İTÜ VLSI raporu -->
-                        <tr><td>GATE</td><td>ANİBAL</td><td><a href="dosyalar/2022-analog-gate-anibal.pdf" target="_blank" class="btn">PDF Aç</a></td></tr> <!-- GATE raporu -->
-                        <tr><td>Küp-X</td><td>CHEEF-X</td><td><a href="dosyalar/2022-analog-kup-x.pdf" target="_blank" class="btn">PDF Aç</a></td></tr> <!-- Küp-X raporu -->
+                    <tbody>
+                        <tr data-kategori="analog"><td>CHIPWARE</td><td>Anti Noise</td><td><a href="dosyalar/2022-analog-chipware.pdf" target="_blank" class="btn">PDF Aç</a></td></tr>
+                        <tr data-kategori="analog"><td>İTÜ VLSI</td><td>LTE için aktif süzgeç</td><td><a href="dosyalar/2022-analog-itu-vlsi.pdf" target="_blank" class="btn">PDF Aç</a></td></tr>
+                        <tr data-kategori="analog"><td>GATE</td><td>ANİBAL</td><td><a href="dosyalar/2022-analog-gate-anibal.pdf" target="_blank" class="btn">PDF Aç</a></td></tr>
+                        <tr data-kategori="analog"><td>Küp-X</td><td>CHEEF-X</td><td><a href="dosyalar/2022-analog-kup-x.pdf" target="_blank" class="btn">PDF Aç</a></td></tr>
+                    </tbody>
                     </tbody>
                 </table> 
             </div> 
@@ -71,7 +75,27 @@
             <p><a href="dosyalar/plan-belgesi.pdf" target="_blank">9 Haftalık Plan Belgemiz (PDF)</a></p> <!-- Plan belgesi linki -->
         </section> 
 
-    </main> <!-- main'in sonu -->
+    </main> 
+            <!-- 7. HAFTA: Arama ve filtre kutusu -->
+        <section>
+            <h2>Belge Ara</h2>
+            <div class="filtre-satir">
+                <div>
+                    <label for="arama">Ara</label>
+                    <input type="search" id="arama" placeholder="Örn: ÖTR, CHIPWARE, sunum...">
+                </div>
+                <div>
+                    <label for="kategori-filtre">Kategori</label>
+                    <select id="kategori-filtre">
+                        <option value="hepsi">Tümü</option>
+                        <option value="analog">Analog</option>
+                        <option value="mikro">Mikrodenetleyici</option>
+                    </select>
+                </div>
+            </div>
+            <p id="sonuc-sayisi"></p>
+            <p id="sonuc-yok" hidden>Aramanıza uygun sonuç bulunamadı.</p>
+        </section>
 
     <footer> <!-- Alt bilgi -->
         <p>&copy; 2026 TEKNOFEST Çip Tasarım Takımı | ÖGE Takımı</p> <!-- Telif yazısı -->
