@@ -279,6 +279,32 @@ td button {                               /* 6. HAFTA: Yönetim tablosundaki kü
 .sil-btn {                                /* 6. HAFTA: Sil butonu kırmızı */
     background-color: var(--vurgu-rengi);
 }
+.filtre-satir {                         
+
+    /* 7. HAFTA: Arama kutusu ile kategori listesini yan yana dizer */
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;                      /* Telefonda sığmazsa alt alta geçer */
+}
+
+.filtre-satir > div {                    
+    flex: 1;
+    min-width: 220px;
+}
+
+#sonuc-sayisi {                           
+    color: #666;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+#sonuc-yok {                             
+    background-color: #fdf0ef;
+    border-left: 5px solid var(--vurgu-rengi);
+    padding: 10px 15px;
+    border-radius: 4px;
+    margin-top: 10px;
+}
 @media (max-width: 600px) {               /* 600px ve altı (mobil) ekranlar için kurallar */
     body {                                /* Mobilde sayfa boşluğunu azaltır */
         padding: 10px;
