@@ -1,52 +1,72 @@
 <!DOCTYPE html>
-<html lang="tr"> <!-- HTML belgesi başlar; dil Türkçe -->
+<html lang="tr"> 
 <head> <!-- Sayfa bilgileri -->
     <meta charset="UTF-8"> <!-- Türkçe karakter desteği -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Telefona uyum -->
     <title>Ekibimiz - TEKNOFEST Çip Tasarım</title> <!-- Sekme başlığı -->
     <link rel="stylesheet" href="stil.css"> <!-- Ortak CSS dosyası -->
 </head> 
-<body> <!-- Görünen içerik başlar -->
+<body> <!-- Görünen içerik  -->
 
     <header> <!-- Üst başlık alanı -->
         <h1>TEKNOFEST Çip Tasarım Takımı</h1> <!-- Ana başlık -->
         <p>Projemizi Geliştiren Ekip Üyeleri</p> <!-- Alt başlık -->
-    </header> <!-- header'ın sonu -->
+    </header> 
 <!-- 5. hafta değişiklik hamburger butonu koyduk-->
     <nav> <!-- Menü alanı -->
         <button class="menu-btn" type="button">☰ Menü</button> 
         <ul id="menu"> <!-- Menü listesi -->
-            <li><a href="index.html">Ana Sayfa</a></li> <!-- Ana sayfa linki -->
-            <li><a href="kurallar.html">Kurallar</a></li> <!-- Kurallar linki -->
-            <li><a href="raporlar.html">Raporlar</a></li> <!-- Raporlar linki -->
-            <li><a href="ekibimiz.html" class="aktif">Ekibimiz</a></li> <!-- Bu sayfa (aktif) -->
-            <li><a href="katil.html">Katıl / Başvuru</a></li> <!-- Başvuru linki -->
-            <li><a href="iletisim.html">İletişim</a></li> <!-- İletişim linki -->
+            <li><a href="index.html">Ana Sayfa</a></li> 
+            <li><a href="kurallar.html">Kurallar</a></li> 
+            <li><a href="raporlar.html">Raporlar</a></li> 
+            <li><a href="ekibimiz.html" class="aktif">Ekibimiz</a></li> 
+            <li><a href="katil.html">Katıl / Başvuru</a></li> 
+            <li><a href="iletisim.html">İletişim</a></li> 
         </ul> <!-- tüm menülere aynı sistemi koyduk-->
     </nav> 
 
     <main> <!-- Ana içerik -->
-        <h2>Takım Kadromuz</h2> <!-- Bölüm başlığı -->
+        <h2>Takım Kadromuz</h2> 
+                <!-- 7. HAFTA: Arama ve filtre kutusu -->
+        <section>
+            <div class="filtre-satir">
+                <div>
+                    <label for="arama">Üye veya görev ara</label>
+                    <input type="search" id="arama" placeholder="Örn: Ömer, Verilog, test...">
+                </div>
+                <div>
+                    <label for="kategori-filtre">Görev alanı</label>
+                    <select id="kategori-filtre">
+                        <option value="hepsi">Tümü</option>
+                        <option value="rtl">RTL Tasarım</option>
+                        <option value="web">Web ve Arayüz</option>
+                        <option value="dogrulama">Doğrulama ve Test</option>
+                    </select>
+                </div>
+            </div>
+            <p id="sonuc-sayisi"></p>
+            <p id="sonuc-yok" hidden>Aramanıza uygun üye bulunamadı.</p>
+        </section>
 
         <div class="grid-container"> <!-- Üye kartlarını Grid ile yan yana dizer -->
-            <section> <!-- 1. üye kartı -->
+            <section data-kategori="rtl"> 
                 <h3>Takım Lideri / RTL Tasarımcısı</h3> <!-- Görev unvanı -->
                 <p><strong>Ad Soyad:</strong> Ömer Pekdemir</p> <!-- Üye adı -->
                 <p><strong>Görev:</strong> Mimari tasarım, Verilog kodlama ve simülasyon.</p> <!-- Görev açıklaması -->
-            </section> <!-- 1. kartın sonu -->
+            </section> 
 
-            <section> <!-- 2. üye kartı -->
-                <h3>Web ve Arayüz Geliştiricisi</h3> <!-- Görev unvanı -->
-                <p><strong>Ad Soyad:</strong> Gencay Sayar</p> <!-- Üye adı -->
-                <p><strong>Görev:</strong> HTML5, CSS3, responsive tasarım ve site yönetimi.</p> <!-- Görev açıklaması -->
-            </section> <!-- 2. kartın sonu -->
+            <section data-kategori="web">
+                <h3>Web ve Arayüz Geliştiricisi</h3> 
+                <p><strong>Ad Soyad:</strong> Gencay Sayar</p> 
+                <p><strong>Görev:</strong> HTML5, CSS3, responsive tasarım ve site yönetimi.</p> 
+            </section> 
 
-            <section> <!-- 3. üye kartı -->
-                <h3>Doğrulama ve Test Sorumlusu</h3> <!-- Görev unvanı -->
-                <p><strong>Ad Soyad:</strong> Muhammed Emin Ergin</p> <!-- Üye adı -->
-                <p><strong>Görev:</strong> Testbench yazımı, dalga formu analizi ve raporlama.</p> <!-- Görev açıklaması -->
-            </section> <!-- 3. kartın sonu -->
-        </div> <!-- grid-container'ın sonu -->
+            <section data-kategori="dogrulama">
+                <h3>Doğrulama ve Test Sorumlusu</h3> 
+                <p><strong>Ad Soyad:</strong> Muhammed Emin Ergin</p> 
+                <p><strong>Görev:</strong> Testbench yazımı, dalga formu analizi ve raporlama.</p> 
+            </section> 
+        </div> 
 
         <section> <!-- Fotoğraf bölümü -->
             <h2>Çalışmalarımızdan Kareler</h2> <!-- Bölüm başlığı -->
@@ -55,12 +75,12 @@
                 <img src="img/calisma-2.jpg" alt="FPGA üzerinde test"> <!-- 2. fotoğraf -->
                 <img src="img/calisma-3.jpg" alt="Rapor planlama toplantısı"> <!-- 3. fotoğraf -->
             </div> <!-- galeri -->
-        </section> <!-- Fotoğraf bölümünün sonu -->
+        </section> 
     </main> 
 
     <footer> <!-- Alt bilgi -->
         <p>&copy; 2026 TEKNOFEST Çip Tasarım Takımı | ÖGE Takımı</p> <!-- Telif yazısı -->
-    </footer> <!-- footer'ın sonu -->
+    </footer> 
 
     <script src="script.js" defer></script> <!-- 5. HAFTA: JavaScript dosyası -->
 </body> 
