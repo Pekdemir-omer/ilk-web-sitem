@@ -58,20 +58,20 @@ if (form) {
 // Başvuruların listeleneceği tablo gövdesini seçer (sadece katil.html'de var)
 const tablo = document.querySelector("#basvuru-listesi");
 
-// Düzenlenen başvurunun sırasını tutar; null ise yeni başvuru ekleniyor demektir
+
 let duzenlenenSira = null;
 
-// localStorage'daki başvuruları dizi olarak getirir; hiç yoksa boş dizi döner
+
 function basvurulariGetir() {
     return JSON.parse(localStorage.getItem("basvurular")) || [];
 }
 
-// Başvuru dizisini yazıya (JSON) çevirip localStorage'a kaydeder
+
 function basvurulariYaz(liste) {
     localStorage.setItem("basvurular", JSON.stringify(liste));
 }
 
-// CREATE ve UPDATE: Formdaki bilgileri alıp yeni kayıt ekler ya da seçili kaydı günceller
+
 function basvuruKaydet() {
     const basvuru = {
         adsoyad: form.adsoyad.value,
@@ -137,7 +137,7 @@ function duzenle(sira) {
     uyariGoster("Bilgileri değiştirip Gönder'e basın.", "bilgi");
 }
 
-// DELETE: Onay alındıktan sonra seçilen başvuruyu siler
+
 function sil(sira) {
     if (!confirm("Bu başvuru silinsin mi?")) return;
     const liste = basvurulariGetir();
@@ -147,11 +147,54 @@ function sil(sira) {
     uyariGoster("Başvuru silindi.", "hata");
 }
 
-// Sayfada tablo varsa (katil.html) listeyi gösterir ve form temizlenince düzenleme modundan çıkar
 if (tablo) {
     listeyiGoster();
     form.addEventListener("reset", () => {
         duzenlenenSira = null;
         form.cv.required = true;
     });
+}
+
+
+// ===== 7. HAFTA: Canlı Arama ve Kategori Filtreleme =====
+
+
+const aramaKutusu = document.querySelector("#arama");
+const kategoriSecimi = document.querySelector("#kategori-filtre");
+const sonucSayisi = document.querySelector("#sonuc-sayisi");
+const sonucYok = document.querySelector("#sonuc-yok");
+
+
+function filtrele() {
+    const aranan = aramaKutusu.value.trim().toLocaleLowerCase("tr"); 
+    const kategori = kategoriSecimi.value;                           
+    const ogeler = document.querySelectorAll("[data-kategori]");     
+    let gorunenSayi = 0;                                         
+
+    ogeler.forEach((oge) => {
+        const yaziUyuyor = oge.textContent.toLocaleLowerCase("tr").includes(aranan); 
+        const kategoriUyuyor = kategori === "hepsi" || oge.dataset.kategori === kategori;
+        const gorunsun = yaziUyuyor && kategoriUyuyor;              
+
+        oge.hidden = !gorunsun;                                     
+        if (gorunsun) gorunenSayi++;             
+    });
+
+    // İçindeki bütün satırlar gizlenen bölümü (boş kalan tabloyu) da gizler
+    document.querySelectorAll("section").forEach((bolum) => {
+        const icindekiler = bolum.querySelectorAll("[data-kategori]");
+        if (icindekiler.length > 0) {
+            bolum.hidden = [...icindekiler].every((o) => o.hidden);
+        }
+    });
+
+    sonucSayisi.textContent = gorunenSayi + " sonuç gösteriliyor";   
+    sonucYok.hidden = gorunenSayi !== 0;                            
+}
+
+
+if (aramaKutusu && kategoriSecimi) {
+    aramaKutusu.addEventListener("input", filtrele);     // Her tuşa basışta filtrele (canlı arama)
+    kategoriSecimi.addEventListener("change", filtrele); 
+    filtrele();                                      
 }
