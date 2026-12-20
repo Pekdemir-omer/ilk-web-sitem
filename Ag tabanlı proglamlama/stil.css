@@ -129,7 +129,7 @@ nav ul li a.aktif {                       /* Üzerine gelinen veya aktif menü �
 
 .grid-container {                         /* Kutuları duyarlı ızgara (grid) düzeninde dizer */
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+       grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); /* 8. HAFTA:  */
     gap: 20px;
     margin-top: 20px;
 }
@@ -227,7 +227,7 @@ textarea:user-valid {                     /* Geçerli girilen alanlara yeşil ç
 
 .galeri {                                 /* Galeri görsellerini duyarlı ızgarada dizer */
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); /* 8. HAFTA: dar ekranda taşmayı önler */
     gap: 15px;
 }
 
@@ -305,22 +305,102 @@ td button {                               /* 6. HAFTA: Yönetim tablosundaki kü
     border-radius: 4px;
     margin-top: 10px;
 }
-@media (max-width: 600px) {               /* 600px ve altı (mobil) ekranlar için kurallar */
-    body {                                /* Mobilde sayfa boşluğunu azaltır */
+
+/* 8. HAFTA: Responsive Tamamlama */
+/*  genel kurallar → tablet → mobil */
+
+
+img { 
+    max-width: 100%;
+    height: auto;
+}
+
+fieldset { 
+    min-width: 0;
+}
+
+@media (hover: none) {                    /*Dokunmatik ekranlar  */
+    .grid-container section:hover {       
+        transform: none;
+    }
+}
+
+@media (max-width: 900px) {               
+    body {
+        padding: 15px;                  
+    }
+
+    header h1 {
+        font-size: 1.8rem;           
+    }
+
+    nav ul li a {
+        padding: 8px 12px;                
+        font-size: 0.95rem;
+    }
+
+    th, td {
+        padding: 10px 12px;              
+    }
+}
+
+@media (max-width: 600px) {               
+    body {                               
         padding: 10px;
     }
 
-    .menu-btn {                           /* Mobilde menü butonunu gösterir */
+    header {                              
+        padding: 15px;
+    }
+
+    header h1 {                           
+        font-size: 1.4rem;
+    }
+
+    section {                           
+        padding: 12px;
+    }
+
+    .menu-btn {                          
+
         display: block;
     }
 
-    nav ul {                              /* Mobilde menüyü gizler, alt alta dizilecek şekilde hazırlar */
+    nav ul {                              
         display: none;
         flex-direction: column;
+        align-items: stretch;           
         margin-top: 10px;
     }
 
-    nav ul.acik {                         /* Menü açıldığında listeyi gösterir */
+    nav ul.acik {                        
         display: flex;
+    }
+
+    nav ul li a {                         /* Parmakla basması kolay büyük menü linkleri */
+        display: block;
+        text-align: center;
+        padding: 12px;
+    }
+
+    th, td {                              
+        padding: 8px;
+        font-size: 0.9rem;
+    }
+
+    .filtre-satir > div {                 
+        min-width: 100%;
+    }
+
+    form button {                         
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .uyari {                              /*Uyarı kutusu telefonda ekranın tamamına yayılır */
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+        text-align: center;
     }
 }
