@@ -1,9 +1,6 @@
 # ÖGE Takımı | TEKNOFEST Çip Tasarım Yarışması
-Siteyi kurmaktaki amacım bu alanda yarışmaya katılmak isteyen üniversite öğrencilerin yarışma hakkında kolay bir şekilde fikir sahibi olmaları.
-Siteye giren Öğrencinin yarışma tarihlerini sitenin içine koydum. Aynı zamanda da yarışma hakkında tecrübesi olması açısından daha önceki yarışmalardan çıkan raporları da siteye ekleyerek incelemesini istedim. 
-Kendi takımımızı da tanıtarak bizim takımımıza da katılabilmeleri için başvuru sayfası koydum.
-Önemli bir yarışma olduğundan dolayı bireysel başvuruların çok yüzeysel olacağını düşünerek cv ve bu alandan neye ilgisi olduğunu ölçmek istedim. Başvurulara en kısa zamanda geri dönerek takımızı genişletmek istedim.
-
+Siteyi kurmaktaki amacım, bu alanda yarışmaya katılmak isteyen üniversite öğrencilerinin yarışma hakkında kolay bir şekilde fikir sahibi olmalarını sağlamaktı. Siteye giren öğrencilerin yarışma sürecini takip edebilmeleri için yarışma takvimini ve kurallarını siteye ekledim. Aynı zamanda yarışma hakkında önceden bilgi sahibi olabilmeleri için geçmiş yıllardaki yarışmalara ait raporları da incelemelerine sundum.
+Yarışmanın kapsamını göz önünde bulundurarak sadece kişisel bilgilerin alındığı bir başvuru formunun çok yüzeysel kalacağını düşündüm. Bu nedenle başvuran öğrencilerin CV'lerini ekleyebilecekleri, ilgi alanlarını seçebilecekleri ve geçmiş deneyimlerinden bahsedebilecekleri alanlar oluşturdum. Buradaki amacım, başvuran öğrencileri daha yakından tanımak ve takımımızı genişletmekti.
 ## Siteyi nasıl çalıştırabilirsiniz?
 
 Projeyi indirip ZIP dosyasını çıkarın. Ana klasördeki `index.html` dosyasını tarayıcıda açabilirsiniz. Başvuruları aynı adres üzerinden denemek için VS Code kullanıyorsanız `index.html` dosyasına sağ tıklayıp Live Server eklentisiyle açabilirsiniz.
@@ -24,3 +21,6 @@ Siteyi HTML, CSS ve JavaScript ile geliştirdim. Ek bir JavaScript kütüphanesi
 Formu denemek için örnek bilgiler ve kişisel bilgi içermeyen bir PDF kullanın. Başvuruyu kaydettikten sonra sayfayı yenilerseniz kaydı tabloda tekrar görebilirsiniz.
 
 Başvuru işlemlerini göstermek için tarayıcının `localStorage` özelliğini kullandım. Kayıtlar yalnızca kullandığınız tarayıcıda ve site adresinde tutulur. Site verilerini temizlediğinizde kayıtlar silinir. Başvuru takıma iletilmez.
+## Projeyi geliştirirken
+
+Bu projeyi geliştirirken HTML ile sayfaların temel yapısını oluşturdum. CSS ile sayfaların tasarımını ve farklı ekran boyutlarına uyumunu sağladım. JavaScript ile mobil menü, başvuru işlemleri, arama ve filtreleme gibi özellikleri geliştirdim. Başvuruların kaydedilmesi, listelenmesi, güncellenmesi ve silinmesi işlemlerinde localStorage kullandım.
